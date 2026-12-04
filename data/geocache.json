@@ -1213,6 +1213,12 @@
 "lon": -77.411202,
 "on": "2026-10-21"
 },
+"city|US|columbia|sc": {
+"by": "nominatim",
+"lat": 34.000754,
+"lon": -81.035231,
+"on": "2026-12-04"
+},
 "city|US|cookeville|tn": {
 "by": "nominatim",
 "lat": 36.162389,
@@ -1786,6 +1792,12 @@
 "lat": 37.692236,
 "lon": -97.337545,
 "on": "2026-10-21"
+},
+"city|US|winter haven|fl": {
+"by": "nominatim",
+"lat": 28.022243,
+"lon": -81.732857,
+"on": "2026-12-04"
 },
 "city|US|worcester|ma": {
 "by": "nominatim",
@@ -2639,6 +2651,10 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|the arcade 80s|winter haven|fl": {
+"miss": true,
+"on": "2026-12-04"
+},
 "venue|US|the bearded dragon|bernardsville|nj": {
 "by": "nominatim",
 "lat": 40.723804,
@@ -2668,6 +2684,10 @@
 "lat": 37.990378,
 "lon": -87.493969,
 "on": "2026-10-21"
+},
+"venue|US|the side deck gaming cafe columbia|columbia|sc": {
+"miss": true,
+"on": "2026-12-04"
 },
 "venue|US|the sorcerers inn|randolph|ma": {
 "by": "nominatim",
