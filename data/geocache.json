@@ -1339,6 +1339,12 @@
 "lon": -81.657918,
 "on": "2026-10-21"
 },
+"city|US|kansas city|mo": {
+"by": "nominatim",
+"lat": 39.100105,
+"lon": -94.578142,
+"on": "2026-12-10"
+},
 "city|US|kissimmee|fl": {
 "by": "nominatim",
 "lat": 28.291899,
@@ -2420,6 +2426,10 @@
 "lat": 44.969333,
 "lon": -93.273714,
 "on": "2026-10-21"
+},
+"venue|US|mission board games kc north|kansas city|mo": {
+"miss": true,
+"on": "2026-12-10"
 },
 "venue|US|mission board games kc north|mission|ks": {
 "miss": true,
