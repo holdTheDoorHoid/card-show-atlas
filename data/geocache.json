@@ -1261,6 +1261,12 @@
 "lon": -97.332746,
 "on": "2026-10-21"
 },
+"city|US|fresno|ca": {
+"by": "nominatim",
+"lat": 36.739442,
+"lon": -119.78483,
+"on": "2026-12-11"
+},
 "city|US|galesburg|il": {
 "by": "nominatim",
 "lat": 40.947565,
@@ -2004,6 +2010,16 @@
 "venue|US|better plays gaming|stow|oh": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|bird dog cards and comix|fresno|ca": {
+"miss": true,
+"on": "2026-12-11"
+},
+"venue|US|black castle gamez|cedar park|tx": {
+"by": "nominatim",
+"lat": 30.52891,
+"lon": -97.815172,
+"on": "2026-12-11"
 },
 "venue|US|branch park pavilion|austin|tx": {
 "miss": true,
