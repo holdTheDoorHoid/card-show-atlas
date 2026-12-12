@@ -1159,6 +1159,12 @@
 "lon": -108.49607,
 "on": "2026-10-21"
 },
+"city|US|blountville|tn": {
+"by": "nominatim",
+"lat": 36.533159,
+"lon": -82.326806,
+"on": "2026-12-12"
+},
 "city|US|boise|id": {
 "by": "nominatim",
 "lat": 43.616616,
@@ -1787,6 +1793,12 @@
 "lon": -77.036385,
 "on": "2026-10-21"
 },
+"city|US|waynesboro|pa": {
+"by": "nominatim",
+"lat": 39.755783,
+"lon": -77.577651,
+"on": "2026-12-12"
+},
 "city|US|webster|tx": {
 "by": "nominatim",
 "lat": 29.535172,
@@ -2251,6 +2263,10 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|grand line collectibles|blountville|tn": {
+"miss": true,
+"on": "2026-12-12"
+},
 "venue|US|greater columbus convention center|columbus|oh": {
 "by": "nominatim",
 "lat": 39.971879,
@@ -2605,6 +2621,12 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|robo hunters|chino hills|ca": {
+"by": "nominatim",
+"lat": 34.00068,
+"lon": -117.730454,
+"on": "2026-12-12"
+},
 "venue|US|rochester ccg|rochester|ny": {
 "miss": true,
 "on": "2026-10-21"
@@ -2710,6 +2732,10 @@
 "lat": 37.990378,
 "lon": -87.493969,
 "on": "2026-10-21"
+},
+"venue|US|the lichs lair|waynesboro|pa": {
+"miss": true,
+"on": "2026-12-12"
 },
 "venue|US|the side deck gaming cafe columbia|columbia|sc": {
 "miss": true,
