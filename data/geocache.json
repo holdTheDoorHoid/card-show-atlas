@@ -1033,6 +1033,18 @@
 "lon": -114.01062,
 "on": "2026-10-21"
 },
+"city|CA|beloeil|qc": {
+"by": "nominatim",
+"lat": 45.564318,
+"lon": -73.204007,
+"on": "2026-12-16"
+},
+"city|CA|brossard|qc": {
+"by": "nominatim",
+"lat": 45.455458,
+"lon": -73.46787,
+"on": "2026-12-16"
+},
 "city|CA|burnaby|bc": {
 "by": "nominatim",
 "lat": 49.24338,
@@ -1044,6 +1056,18 @@
 "lat": 51.045606,
 "lon": -114.057541,
 "on": "2026-10-21"
+},
+"city|CA|chambly|qc": {
+"by": "nominatim",
+"lat": 45.448347,
+"lon": -73.293694,
+"on": "2026-12-16"
+},
+"city|CA|charlottetown|pe": {
+"by": "nominatim",
+"lat": 46.235419,
+"lon": -63.126539,
+"on": "2026-12-16"
 },
 "city|CA|chilliwack|bc": {
 "by": "nominatim",
@@ -1061,6 +1085,24 @@
 "by": "nominatim",
 "lat": 49.689406,
 "lon": -124.995496,
+"on": "2026-12-16"
+},
+"city|CA|cowansville|qc": {
+"by": "nominatim",
+"lat": 45.207613,
+"lon": -72.747919,
+"on": "2026-12-16"
+},
+"city|CA|elmvale|on": {
+"by": "nominatim",
+"lat": 45.396893,
+"lon": -75.630645,
+"on": "2026-12-16"
+},
+"city|CA|fredericton|nb": {
+"by": "nominatim",
+"lat": 45.963231,
+"lon": -66.643243,
 "on": "2026-12-16"
 },
 "city|CA|gibbons|ab": {
@@ -1193,10 +1235,22 @@
 "lon": -73.421698,
 "on": "2026-10-21"
 },
+"city|CA|sainte catherine|qc": {
+"by": "nominatim",
+"lat": 45.40049,
+"lon": -73.576257,
+"on": "2026-12-16"
+},
 "city|CA|sarnia|on": {
 "by": "nominatim",
 "lat": 42.974382,
 "lon": -82.403533,
+"on": "2026-12-16"
+},
+"city|CA|slave lake|ab": {
+"by": "nominatim",
+"lat": 55.281074,
+"lon": -114.771788,
 "on": "2026-12-16"
 },
 "city|CA|toronto|on": {
@@ -1210,6 +1264,12 @@
 "lat": 49.260872,
 "lon": -123.113952,
 "on": "2026-10-21"
+},
+"city|CA|vaughan|on": {
+"by": "nominatim",
+"lat": 43.794154,
+"lon": -79.526802,
+"on": "2026-12-16"
 },
 "city|CA|west kelowna|bc": {
 "by": "nominatim",
@@ -1228,6 +1288,18 @@
 "lat": 42.31674,
 "lon": -83.037339,
 "on": "2026-10-21"
+},
+"city|US|agawam|ma": {
+"by": "nominatim",
+"lat": 42.068862,
+"lon": -72.61516,
+"on": "2026-12-16"
+},
+"city|US|akron|oh": {
+"by": "nominatim",
+"lat": 41.083064,
+"lon": -81.518485,
+"on": "2026-12-16"
 },
 "city|US|alameda|ca": {
 "by": "nominatim",
@@ -1271,6 +1343,18 @@
 "lon": -85.680254,
 "on": "2026-12-16"
 },
+"city|US|ann arbor|mi": {
+"by": "nominatim",
+"lat": 42.281372,
+"lon": -83.748462,
+"on": "2026-12-16"
+},
+"city|US|anniston|al": {
+"by": "nominatim",
+"lat": 33.662482,
+"lon": -85.828322,
+"on": "2026-12-16"
+},
 "city|US|appleton|wi": {
 "by": "nominatim",
 "lat": 44.261397,
@@ -1307,6 +1391,18 @@
 "lon": -92.523798,
 "on": "2026-12-16"
 },
+"city|US|bayside|wi": {
+"by": "nominatim",
+"lat": 43.186087,
+"lon": -87.904897,
+"on": "2026-12-16"
+},
+"city|US|beckett ridge|oh": {
+"by": "nominatim",
+"lat": 39.34393,
+"lon": -84.438848,
+"on": "2026-12-16"
+},
 "city|US|belton|mo": {
 "by": "nominatim",
 "lat": 38.81081,
@@ -1337,6 +1433,12 @@
 "lon": -75.912519,
 "on": "2026-12-16"
 },
+"city|US|blacksburg|va": {
+"by": "nominatim",
+"lat": 37.229657,
+"lon": -80.413677,
+"on": "2026-12-16"
+},
 "city|US|bloomington|il": {
 "by": "nominatim",
 "lat": 40.479783,
@@ -1348,6 +1450,12 @@
 "lat": 36.533159,
 "lon": -82.326806,
 "on": "2026-12-12"
+},
+"city|US|boerne|tx": {
+"by": "nominatim",
+"lat": 29.794664,
+"lon": -98.73197,
+"on": "2026-12-16"
 },
 "city|US|boise|id": {
 "by": "nominatim",
@@ -1361,6 +1469,12 @@
 "lon": -71.05783,
 "on": "2026-10-21"
 },
+"city|US|bradenton|fl": {
+"by": "nominatim",
+"lat": 27.498928,
+"lon": -82.574819,
+"on": "2026-12-16"
+},
 "city|US|brainerd|mn": {
 "by": "nominatim",
 "lat": 46.358022,
@@ -1373,6 +1487,18 @@
 "lon": -93.216926,
 "on": "2026-10-21"
 },
+"city|US|brookfield|wi": {
+"by": "nominatim",
+"lat": 43.061558,
+"lon": -88.126068,
+"on": "2026-12-16"
+},
+"city|US|brooklyn|ny": {
+"by": "nominatim",
+"lat": 40.652601,
+"lon": -73.949721,
+"on": "2026-12-16"
+},
 "city|US|burnsville|mn": {
 "by": "nominatim",
 "lat": 44.767057,
@@ -1383,6 +1509,18 @@
 "by": "nominatim",
 "lat": 37.727469,
 "lon": -89.216655,
+"on": "2026-12-16"
+},
+"city|US|carmichael|ca": {
+"by": "nominatim",
+"lat": 38.627099,
+"lon": -121.322242,
+"on": "2026-12-16"
+},
+"city|US|carrollton|tx": {
+"by": "nominatim",
+"lat": 32.951547,
+"lon": -96.903424,
 "on": "2026-12-16"
 },
 "city|US|cedar park|tx": {
@@ -1403,6 +1541,12 @@
 "lon": -80.843083,
 "on": "2026-10-21"
 },
+"city|US|chesterfield|mi": {
+"by": "nominatim",
+"lat": 42.433186,
+"lon": -83.303729,
+"on": "2026-12-16"
+},
 "city|US|chicopee|ma": {
 "by": "nominatim",
 "lat": 42.148769,
@@ -1421,17 +1565,35 @@
 "lon": -84.512741,
 "on": "2026-10-21"
 },
+"city|US|clermont|fl": {
+"by": "nominatim",
+"lat": 28.555191,
+"lon": -81.766949,
+"on": "2026-12-16"
+},
 "city|US|college park|md": {
 "by": "nominatim",
 "lat": 38.980666,
 "lon": -76.936919,
 "on": "2026-10-21"
 },
+"city|US|collierville|tn": {
+"by": "nominatim",
+"lat": 35.042036,
+"lon": -89.664527,
+"on": "2026-12-16"
+},
 "city|US|colonial heights|va": {
 "by": "nominatim",
 "lat": 37.255572,
 "lon": -77.411202,
 "on": "2026-10-21"
+},
+"city|US|colorado springs|co": {
+"by": "nominatim",
+"lat": 38.833958,
+"lon": -104.825348,
+"on": "2026-12-16"
 },
 "city|US|columbia|mo": {
 "by": "nominatim",
@@ -1499,6 +1661,12 @@
 "lon": -83.04664,
 "on": "2026-11-15"
 },
+"city|US|diamond bar|ca": {
+"by": "nominatim",
+"lat": 34.028623,
+"lon": -117.810337,
+"on": "2026-12-16"
+},
 "city|US|dover|pa": {
 "by": "nominatim",
 "lat": 40.001449,
@@ -1529,11 +1697,23 @@
 "lon": -74.617149,
 "on": "2026-12-16"
 },
+"city|US|ellport|pa": {
+"by": "nominatim",
+"lat": 40.863953,
+"lon": -80.258951,
+"on": "2026-12-16"
+},
 "city|US|enfield|ct": {
 "by": "nominatim",
 "lat": 41.976772,
 "lon": -72.591711,
 "on": "2026-10-21"
+},
+"city|US|fairlawn|oh": {
+"by": "nominatim",
+"lat": 41.132664,
+"lon": -81.626205,
+"on": "2026-12-16"
 },
 "city|US|fairview heights|il": {
 "by": "nominatim",
@@ -1553,6 +1733,12 @@
 "lon": -83.70495,
 "on": "2026-12-16"
 },
+"city|US|findlay|oh": {
+"by": "nominatim",
+"lat": 41.041387,
+"lon": -83.650398,
+"on": "2026-12-16"
+},
 "city|US|florence|al": {
 "by": "nominatim",
 "lat": 34.79981,
@@ -1570,6 +1756,12 @@
 "lat": 32.753177,
 "lon": -97.332746,
 "on": "2026-10-21"
+},
+"city|US|framingham|ma": {
+"by": "nominatim",
+"lat": 42.277318,
+"lon": -71.41659,
+"on": "2026-12-16"
 },
 "city|US|fredericksburg|va": {
 "by": "nominatim",
@@ -1601,11 +1793,23 @@
 "lon": -90.371217,
 "on": "2026-10-21"
 },
+"city|US|galesburg|mi": {
+"by": "nominatim",
+"lat": 42.288653,
+"lon": -85.418056,
+"on": "2026-12-16"
+},
 "city|US|galveston|tx": {
 "by": "nominatim",
 "lat": 29.3057,
 "lon": -94.793325,
 "on": "2026-10-21"
+},
+"city|US|gap|pa": {
+"by": "nominatim",
+"lat": 39.987325,
+"lon": -76.020507,
+"on": "2026-12-16"
 },
 "city|US|garden city|mi": {
 "by": "nominatim",
@@ -1613,10 +1817,34 @@
 "lon": -83.331042,
 "on": "2026-10-21"
 },
+"city|US|garden grove|ca": {
+"by": "nominatim",
+"lat": 33.774629,
+"lon": -117.946372,
+"on": "2026-12-16"
+},
+"city|US|gardena|ca": {
+"by": "nominatim",
+"lat": 33.88156,
+"lon": -118.293588,
+"on": "2026-12-16"
+},
+"city|US|gettysburg|pa": {
+"by": "nominatim",
+"lat": 39.830897,
+"lon": -77.231012,
+"on": "2026-12-16"
+},
 "city|US|gillette|wy": {
 "by": "nominatim",
 "lat": 44.290635,
 "lon": -105.501876,
+"on": "2026-12-16"
+},
+"city|US|glendale|az": {
+"by": "nominatim",
+"lat": 33.538686,
+"lon": -112.185994,
 "on": "2026-12-16"
 },
 "city|US|goose creek|sc": {
@@ -1630,6 +1858,12 @@
 "lat": 41.411996,
 "lon": -83.864385,
 "on": "2026-10-21"
+},
+"city|US|green bay|wi": {
+"by": "nominatim",
+"lat": 44.512638,
+"lon": -88.012579,
+"on": "2026-12-16"
 },
 "city|US|greeneville|tn": {
 "by": "nominatim",
@@ -1649,6 +1883,12 @@
 "lon": -94.574093,
 "on": "2026-10-21"
 },
+"city|US|hamden|ct": {
+"by": "nominatim",
+"lat": 41.383623,
+"lon": -72.902007,
+"on": "2026-12-16"
+},
 "city|US|hampton|va": {
 "by": "nominatim",
 "lat": 37.026441,
@@ -1660,6 +1900,24 @@
 "lat": 38.449331,
 "lon": -78.868883,
 "on": "2026-10-21"
+},
+"city|US|hastings|ne": {
+"by": "nominatim",
+"lat": 40.586132,
+"lon": -98.389888,
+"on": "2026-12-16"
+},
+"city|US|henderson|nv": {
+"by": "nominatim",
+"lat": 36.030139,
+"lon": -114.981549,
+"on": "2026-12-16"
+},
+"city|US|hialeah|fl": {
+"by": "nominatim",
+"lat": 25.826777,
+"lon": -80.281401,
+"on": "2026-12-16"
 },
 "city|US|hickory|nc": {
 "by": "nominatim",
@@ -1679,10 +1937,22 @@
 "lon": -95.367697,
 "on": "2026-10-21"
 },
+"city|US|hudsonville|mi": {
+"by": "nominatim",
+"lat": 42.870889,
+"lon": -85.865235,
+"on": "2026-12-16"
+},
 "city|US|huntington beach|ca": {
 "by": "nominatim",
 "lat": 33.678334,
 "lon": -118.000016,
+"on": "2026-12-16"
+},
+"city|US|hurricane|wv": {
+"by": "nominatim",
+"lat": 38.43259,
+"lon": -82.020137,
 "on": "2026-12-16"
 },
 "city|US|idaho falls|id": {
@@ -1721,6 +1991,24 @@
 "lon": -81.657918,
 "on": "2026-10-21"
 },
+"city|US|jackson|mi": {
+"by": "nominatim",
+"lat": 42.246504,
+"lon": -84.401696,
+"on": "2026-12-16"
+},
+"city|US|jackson|tn": {
+"by": "nominatim",
+"lat": 35.614445,
+"lon": -88.817742,
+"on": "2026-12-16"
+},
+"city|US|jasper|in": {
+"by": "nominatim",
+"lat": 38.391423,
+"lon": -86.930872,
+"on": "2026-12-16"
+},
 "city|US|jena|la": {
 "by": "nominatim",
 "lat": 31.683227,
@@ -1732,6 +2020,18 @@
 "lat": 39.100105,
 "lon": -94.578142,
 "on": "2026-12-10"
+},
+"city|US|kent|oh": {
+"by": "nominatim",
+"lat": 41.151311,
+"lon": -81.357805,
+"on": "2026-12-16"
+},
+"city|US|kingwood|tx": {
+"by": "nominatim",
+"lat": 30.049708,
+"lon": -95.18463,
+"on": "2026-12-16"
 },
 "city|US|kissimmee|fl": {
 "by": "nominatim",
@@ -1751,6 +2051,12 @@
 "lon": -83.921026,
 "on": "2026-10-21"
 },
+"city|US|kutztown|pa": {
+"by": "nominatim",
+"lat": 40.517316,
+"lon": -75.777418,
+"on": "2026-12-16"
+},
 "city|US|kyle|tx": {
 "by": "nominatim",
 "lat": 29.989282,
@@ -1767,11 +2073,47 @@
 "lon": -80.066163,
 "on": "2026-10-21"
 },
+"city|US|lakeland|fl": {
+"by": "nominatim",
+"lat": 28.039465,
+"lon": -81.949804,
+"on": "2026-12-16"
+},
 "city|US|lancaster|oh": {
 "by": "nominatim",
 "lat": 39.713675,
 "lon": -82.599329,
 "on": "2026-10-21"
+},
+"city|US|lansing|mi": {
+"by": "nominatim",
+"lat": 42.733825,
+"lon": -84.55463,
+"on": "2026-12-16"
+},
+"city|US|lapeer|mi": {
+"by": "nominatim",
+"lat": 43.051416,
+"lon": -83.318834,
+"on": "2026-12-16"
+},
+"city|US|laramie|wy": {
+"by": "nominatim",
+"lat": 41.311644,
+"lon": -105.591788,
+"on": "2026-12-16"
+},
+"city|US|largo|fl": {
+"by": "nominatim",
+"lat": 27.909467,
+"lon": -82.787324,
+"on": "2026-12-16"
+},
+"city|US|las cruces|nm": {
+"by": "nominatim",
+"lat": 32.314035,
+"lon": -106.779807,
+"on": "2026-12-16"
 },
 "city|US|las vegas|nv": {
 "by": "nominatim",
@@ -1783,6 +2125,10 @@
 "by": "nominatim",
 "lat": 34.605198,
 "lon": -98.395228,
+"on": "2026-12-16"
+},
+"city|US|le roy|ny": {
+"miss": true,
 "on": "2026-12-16"
 },
 "city|US|lebanon|oh": {
@@ -1809,6 +2155,12 @@
 "lon": -86.29366,
 "on": "2026-12-16"
 },
+"city|US|leonardtown|md": {
+"by": "nominatim",
+"lat": 38.291243,
+"lon": -76.635795,
+"on": "2026-12-16"
+},
 "city|US|lexington|ma": {
 "by": "nominatim",
 "lat": 42.447317,
@@ -1833,10 +2185,28 @@
 "lon": -105.016649,
 "on": "2026-10-21"
 },
+"city|US|livonia|mi": {
+"by": "nominatim",
+"lat": 42.36837,
+"lon": -83.35271,
+"on": "2026-12-16"
+},
+"city|US|lockport|ny": {
+"by": "nominatim",
+"lat": 43.16871,
+"lon": -78.696567,
+"on": "2026-12-16"
+},
 "city|US|lodi|ca": {
 "by": "nominatim",
 "lat": 38.134281,
 "lon": -121.273602,
+"on": "2026-12-16"
+},
+"city|US|logan|ut": {
+"by": "nominatim",
+"lat": 41.731306,
+"lon": -111.834914,
 "on": "2026-12-16"
 },
 "city|US|los angeles|ca": {
@@ -1887,6 +2257,12 @@
 "lon": -93.045699,
 "on": "2026-12-16"
 },
+"city|US|margate|fl": {
+"by": "nominatim",
+"lat": 26.244526,
+"lon": -80.206436,
+"on": "2026-12-16"
+},
 "city|US|marietta|oh": {
 "by": "nominatim",
 "lat": 39.416774,
@@ -1899,11 +2275,29 @@
 "lon": -122.133867,
 "on": "2026-12-16"
 },
+"city|US|marysville|oh": {
+"by": "nominatim",
+"lat": 40.236449,
+"lon": -83.367143,
+"on": "2026-12-16"
+},
 "city|US|matawan|nj": {
 "by": "nominatim",
 "lat": 40.41483,
 "lon": -74.229589,
 "on": "2026-10-21"
+},
+"city|US|mattoon|il": {
+"by": "nominatim",
+"lat": 39.484282,
+"lon": -88.377328,
+"on": "2026-12-16"
+},
+"city|US|maumee|oh": {
+"by": "nominatim",
+"lat": 41.562829,
+"lon": -83.653824,
+"on": "2026-12-16"
 },
 "city|US|mcallen|tx": {
 "by": "nominatim",
@@ -1928,6 +2322,12 @@
 "lat": 33.686399,
 "lon": -117.17786,
 "on": "2026-10-21"
+},
+"city|US|menomonie|wi": {
+"by": "nominatim",
+"lat": 44.876529,
+"lon": -91.927872,
+"on": "2026-12-16"
 },
 "city|US|mentor|oh": {
 "by": "nominatim",
@@ -1965,6 +2365,12 @@
 "lon": -77.649268,
 "on": "2026-10-21"
 },
+"city|US|millersville|pa": {
+"by": "nominatim",
+"lat": 39.997998,
+"lon": -76.354537,
+"on": "2026-12-16"
+},
 "city|US|milwaukee|wi": {
 "by": "nominatim",
 "lat": 43.038648,
@@ -1994,6 +2400,12 @@
 "lat": 30.691346,
 "lon": -88.043751,
 "on": "2026-10-21"
+},
+"city|US|moline|il": {
+"by": "nominatim",
+"lat": 41.506611,
+"lon": -90.514999,
+"on": "2026-12-16"
 },
 "city|US|monroeville|pa": {
 "by": "nominatim",
@@ -2043,16 +2455,58 @@
 "lon": -90.062949,
 "on": "2026-10-21"
 },
+"city|US|newport|tn": {
+"by": "nominatim",
+"lat": 35.967041,
+"lon": -83.187658,
+"on": "2026-12-16"
+},
+"city|US|noblesville|in": {
+"by": "nominatim",
+"lat": 40.046088,
+"lon": -86.013985,
+"on": "2026-12-16"
+},
+"city|US|north liberty|ia": {
+"by": "nominatim",
+"lat": 41.74783,
+"lon": -91.60644,
+"on": "2026-12-16"
+},
+"city|US|northborough|ma": {
+"by": "nominatim",
+"lat": 42.319601,
+"lon": -71.642241,
+"on": "2026-12-16"
+},
 "city|US|northridge|ca": {
 "by": "nominatim",
 "lat": 34.234561,
 "lon": -118.536932,
 "on": "2026-10-21"
 },
+"city|US|ocala|fl": {
+"by": "nominatim",
+"lat": 29.187199,
+"lon": -82.140092,
+"on": "2026-12-16"
+},
+"city|US|oceanside|ca": {
+"by": "nominatim",
+"lat": 33.19587,
+"lon": -117.379483,
+"on": "2026-12-16"
+},
 "city|US|ocoee|fl": {
 "by": "nominatim",
 "lat": 28.569447,
 "lon": -81.544194,
+"on": "2026-12-16"
+},
+"city|US|ogden|ut": {
+"by": "nominatim",
+"lat": 41.223005,
+"lon": -111.973846,
 "on": "2026-12-16"
 },
 "city|US|oklahoma city|ok": {
@@ -2067,11 +2521,23 @@
 "lon": -95.938376,
 "on": "2026-12-16"
 },
+"city|US|oregon|oh": {
+"by": "nominatim",
+"lat": 41.64366,
+"lon": -83.486877,
+"on": "2026-12-16"
+},
 "city|US|orlando|fl": {
 "by": "nominatim",
 "lat": 28.542122,
 "lon": -81.379045,
 "on": "2026-10-21"
+},
+"city|US|oroville|ca": {
+"by": "nominatim",
+"lat": 39.513775,
+"lon": -121.556359,
+"on": "2026-12-16"
 },
 "city|US|oviedo|fl": {
 "by": "nominatim",
@@ -2079,11 +2545,35 @@
 "lon": -81.208494,
 "on": "2026-10-21"
 },
+"city|US|palmerton|pa": {
+"by": "nominatim",
+"lat": 40.801483,
+"lon": -75.610187,
+"on": "2026-12-16"
+},
+"city|US|palmer|ma": {
+"by": "nominatim",
+"lat": 42.157449,
+"lon": -72.329978,
+"on": "2026-12-16"
+},
+"city|US|panama city beach|fl": {
+"by": "nominatim",
+"lat": 30.176591,
+"lon": -85.805386,
+"on": "2026-12-16"
+},
 "city|US|pasadena|ca": {
 "by": "nominatim",
 "lat": 34.147651,
 "lon": -118.144155,
 "on": "2026-10-21"
+},
+"city|US|pawtucket|ri": {
+"by": "nominatim",
+"lat": 41.878953,
+"lon": -71.38212,
+"on": "2026-12-16"
 },
 "city|US|pearisburg|va": {
 "by": "nominatim",
@@ -2121,6 +2611,12 @@
 "lon": -70.667385,
 "on": "2026-12-16"
 },
+"city|US|pocatello|id": {
+"by": "nominatim",
+"lat": 42.862029,
+"lon": -112.450627,
+"on": "2026-12-16"
+},
 "city|US|pomona|ca": {
 "by": "nominatim",
 "lat": 34.055381,
@@ -2145,6 +2641,12 @@
 "lon": -70.760183,
 "on": "2026-10-21"
 },
+"city|US|provo|ut": {
+"by": "nominatim",
+"lat": 40.233729,
+"lon": -111.658709,
+"on": "2026-12-16"
+},
 "city|US|raleigh|nc": {
 "by": "nominatim",
 "lat": 35.780398,
@@ -2155,6 +2657,18 @@
 "by": "nominatim",
 "lat": 34.121841,
 "lon": -117.570148,
+"on": "2026-12-16"
+},
+"city|US|rapid city|sd": {
+"by": "nominatim",
+"lat": 44.080604,
+"lon": -103.228023,
+"on": "2026-12-16"
+},
+"city|US|redmond|or": {
+"by": "nominatim",
+"lat": 44.27262,
+"lon": -121.173921,
 "on": "2026-12-16"
 },
 "city|US|ridgeland|ms": {
@@ -2199,6 +2713,12 @@
 "lon": -122.701098,
 "on": "2026-12-16"
 },
+"city|US|rolla|mo": {
+"by": "nominatim",
+"lat": 37.950932,
+"lon": -91.770808,
+"on": "2026-12-16"
+},
 "city|US|rome|ny": {
 "by": "nominatim",
 "lat": 43.21022,
@@ -2241,11 +2761,35 @@
 "lon": -117.163828,
 "on": "2026-10-21"
 },
+"city|US|san francisco|ca": {
+"by": "nominatim",
+"lat": 37.787936,
+"lon": -122.40752,
+"on": "2026-12-16"
+},
+"city|US|san jose|ca": {
+"by": "nominatim",
+"lat": 37.336166,
+"lon": -121.890591,
+"on": "2026-12-16"
+},
 "city|US|sanborn|ny": {
 "by": "nominatim",
 "lat": 43.136723,
 "lon": -78.884761,
 "on": "2026-10-21"
+},
+"city|US|sandusky|oh": {
+"by": "nominatim",
+"lat": 41.4561,
+"lon": -82.711581,
+"on": "2026-12-16"
+},
+"city|US|sandy springs|ga": {
+"by": "nominatim",
+"lat": 33.924269,
+"lon": -84.378538,
+"on": "2026-12-16"
 },
 "city|US|santa clara|ca": {
 "by": "nominatim",
@@ -2253,10 +2797,22 @@
 "lon": -121.955174,
 "on": "2026-10-21"
 },
+"city|US|santa fe|nm": {
+"by": "nominatim",
+"lat": 35.68761,
+"lon": -105.938456,
+"on": "2026-12-16"
+},
 "city|US|santa fe|tx": {
 "by": "nominatim",
 "lat": 29.378013,
 "lon": -95.105762,
+"on": "2026-12-16"
+},
+"city|US|sayre|pa": {
+"by": "nominatim",
+"lat": 41.981962,
+"lon": -76.514051,
 "on": "2026-12-16"
 },
 "city|US|scottsburg|in": {
@@ -2270,6 +2826,24 @@
 "lat": 47.603832,
 "lon": -122.330062,
 "on": "2026-10-21"
+},
+"city|US|seneca|sc": {
+"by": "nominatim",
+"lat": 34.686532,
+"lon": -82.952729,
+"on": "2026-12-16"
+},
+"city|US|seymour|in": {
+"by": "nominatim",
+"lat": 38.95922,
+"lon": -85.890255,
+"on": "2026-12-16"
+},
+"city|US|shelby|mi": {
+"by": "nominatim",
+"lat": 43.608619,
+"lon": -86.363963,
+"on": "2026-12-16"
 },
 "city|US|short pump|va": {
 "by": "nominatim",
@@ -2289,10 +2863,34 @@
 "lon": -94.177963,
 "on": "2026-12-16"
 },
+"city|US|sioux city|ia": {
+"by": "nominatim",
+"lat": 42.496682,
+"lon": -96.405878,
+"on": "2026-12-16"
+},
 "city|US|sioux falls|sd": {
 "by": "nominatim",
 "lat": 43.547601,
 "lon": -96.729363,
+"on": "2026-12-16"
+},
+"city|US|somerset|ma": {
+"by": "nominatim",
+"lat": 41.769546,
+"lon": -71.128656,
+"on": "2026-12-16"
+},
+"city|US|somersworth|nh": {
+"by": "nominatim",
+"lat": 43.262558,
+"lon": -70.864587,
+"on": "2026-12-16"
+},
+"city|US|sonora|ca": {
+"by": "nominatim",
+"lat": 37.985304,
+"lon": -120.383535,
 "on": "2026-12-16"
 },
 "city|US|south daytona|fl": {
@@ -2313,10 +2911,28 @@
 "lon": -90.190009,
 "on": "2026-10-21"
 },
+"city|US|st peters|mo": {
+"by": "nominatim",
+"lat": 38.791612,
+"lon": -90.595847,
+"on": "2026-12-16"
+},
 "city|US|stafford|va": {
 "by": "nominatim",
 "lat": 38.422268,
 "lon": -77.408407,
+"on": "2026-12-16"
+},
+"city|US|stamford|tx": {
+"by": "nominatim",
+"lat": 32.944882,
+"lon": -99.802453,
+"on": "2026-12-16"
+},
+"city|US|stevens point|wi": {
+"by": "nominatim",
+"lat": 44.523447,
+"lon": -89.584446,
 "on": "2026-12-16"
 },
 "city|US|stillwater|ok": {
@@ -2330,6 +2946,12 @@
 "lat": 41.159626,
 "lon": -81.440626,
 "on": "2026-10-21"
+},
+"city|US|sun prairie|wi": {
+"by": "nominatim",
+"lat": 43.183278,
+"lon": -89.21283,
+"on": "2026-12-16"
 },
 "city|US|syracuse|ny": {
 "by": "nominatim",
@@ -2348,6 +2970,12 @@
 "lat": 30.173419,
 "lon": -95.504686,
 "on": "2026-10-21"
+},
+"city|US|toledo|oh": {
+"by": "nominatim",
+"lat": 41.652914,
+"lon": -83.537817,
+"on": "2026-12-16"
 },
 "city|US|towson|md": {
 "by": "nominatim",
@@ -2391,6 +3019,18 @@
 "lon": -73.592341,
 "on": "2026-10-21"
 },
+"city|US|uniontown|pa": {
+"by": "nominatim",
+"lat": 39.900937,
+"lon": -79.725931,
+"on": "2026-12-16"
+},
+"city|US|vineland|nj": {
+"by": "nominatim",
+"lat": 39.486278,
+"lon": -75.025426,
+"on": "2026-12-16"
+},
 "city|US|virginia beach|va": {
 "by": "nominatim",
 "lat": 36.849658,
@@ -2433,6 +3073,12 @@
 "lon": -92.332874,
 "on": "2026-12-16"
 },
+"city|US|wausau|wi": {
+"by": "nominatim",
+"lat": 44.959786,
+"lon": -89.627279,
+"on": "2026-12-16"
+},
 "city|US|waynesboro|pa": {
 "by": "nominatim",
 "lat": 39.755783,
@@ -2463,6 +3109,12 @@
 "lon": -88.931458,
 "on": "2026-12-16"
 },
+"city|US|west lakeland|mn": {
+"by": "nominatim",
+"lat": 44.970765,
+"lon": -92.822108,
+"on": "2026-12-16"
+},
 "city|US|west lebanon|nh": {
 "by": "nominatim",
 "lat": 43.648281,
@@ -2475,11 +3127,35 @@
 "lon": -97.337545,
 "on": "2026-10-21"
 },
+"city|US|wilmington|de": {
+"by": "nominatim",
+"lat": 39.738331,
+"lon": -75.552747,
+"on": "2026-12-16"
+},
+"city|US|wilmington|il": {
+"by": "nominatim",
+"lat": 39.479442,
+"lon": -90.487456,
+"on": "2026-12-16"
+},
+"city|US|wilson|nc": {
+"by": "nominatim",
+"lat": 35.724172,
+"lon": -77.911524,
+"on": "2026-12-16"
+},
 "city|US|winter haven|fl": {
 "by": "nominatim",
 "lat": 28.022243,
 "lon": -81.732857,
 "on": "2026-12-04"
+},
+"city|US|winter park|fl": {
+"by": "nominatim",
+"lat": 28.597771,
+"lon": -81.351026,
+"on": "2026-12-16"
 },
 "city|US|winter springs|fl": {
 "by": "nominatim",
@@ -2499,6 +3175,12 @@
 "lon": -71.801888,
 "on": "2026-10-21"
 },
+"city|US|worth|il": {
+"by": "nominatim",
+"lat": 41.689978,
+"lon": -87.797414,
+"on": "2026-12-16"
+},
 "city|US|xenia|oh": {
 "by": "nominatim",
 "lat": 39.684782,
@@ -2509,6 +3191,12 @@
 "by": "nominatim",
 "lat": 46.601557,
 "lon": -120.510842,
+"on": "2026-12-16"
+},
+"city|US|yelm|wa": {
+"by": "nominatim",
+"lat": 46.941388,
+"lon": -122.60639,
 "on": "2026-12-16"
 },
 "city|US|yorba linda|ca": {
@@ -2535,6 +3223,12 @@
 "lon": -114.620322,
 "on": "2026-10-21"
 },
+"city|US|zephyrhills|fl": {
+"by": "nominatim",
+"lat": 28.23362,
+"lon": -82.181195,
+"on": "2026-12-16"
+},
 "venue|CA|401 games downtown|concord|on": {
 "miss": true,
 "on": "2026-10-21"
@@ -2551,6 +3245,10 @@
 "lon": -79.499897,
 "on": "2026-10-21"
 },
+"venue|CA|battleground games|fredericton|nb": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|CA|board miniatures hobby store|moncton|nb": {
 "miss": true,
 "on": "2026-12-16"
@@ -2563,6 +3261,12 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|CA|card caster|blainville|qc": {
+"by": "nominatim",
+"lat": 45.65957,
+"lon": -73.85962,
+"on": "2026-12-16"
+},
 "venue|CA|cartes leo|lachute|qc": {
 "by": "nominatim",
 "lat": 45.65066,
@@ -2570,6 +3274,10 @@
 "on": "2026-12-16"
 },
 "venue|CA|cartes sportives rive sud|mcmasterville|qc": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|CA|cartes sportives rive sud|sainte catherine|qc": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -2623,15 +3331,43 @@
 "lon": -122.891368,
 "on": "2026-10-21"
 },
+"venue|CA|exor games|charlottetown|pe": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|CA|fantasy forged cards and collectibles|orangeville|on": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|CA|gamers zone|cowansville|qc": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|CA|heavyjs card house inc|sarnia|on": {
 "miss": true,
 "on": "2026-12-16"
 },
 "venue|CA|hobbiesville|old toronto|on": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|CA|hyper games chamber|slave lake|ab": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|CA|improbable escapes wonderland|kingston|on": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|CA|jacks on queen hobbies games and music|elmvale|on": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|CA|jean coutu dix30|brossard|qc": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|CA|kafee dragon|beloeil|qc": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -2661,6 +3397,10 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|CA|lunivers du fort|chambly|qc": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|CA|metro toronto convention centre|toronto|on": {
 "miss": true,
 "on": "2026-10-21"
@@ -2681,6 +3421,10 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|CA|northern war table|vaughan|on": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|CA|orchard city games|west kelowna|bc": {
 "miss": true,
 "on": "2026-12-16"
@@ -2691,6 +3435,16 @@
 "lon": -73.560705,
 "on": "2026-10-21"
 },
+"venue|CA|quebec la boutique mythique|quebec|qc": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|CA|quest central gaming lounge|port coquitlam|bc": {
+"by": "nominatim",
+"lat": 49.27438,
+"lon": -122.79003,
+"on": "2026-12-16"
+},
 "venue|CA|randolph pub ludique rosemont|montreal|qc": {
 "miss": true,
 "on": "2026-12-16"
@@ -2698,6 +3452,12 @@
 "venue|CA|reliquary cards|calgary|ab": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|CA|rock city comics|rocky mountain house|ab": {
+"by": "nominatim",
+"lat": 52.373431,
+"lon": -114.919611,
+"on": "2026-12-16"
 },
 "venue|CA|studio staja|ottawa|on": {
 "by": "nominatim",
@@ -2713,6 +3473,12 @@
 },
 "venue|CA|the 3d shoppe|oshawa|on": {
 "miss": true,
+"on": "2026-12-16"
+},
+"venue|CA|the dragon|guelph|on": {
+"by": "nominatim",
+"lat": 43.546217,
+"lon": -80.246692,
 "on": "2026-12-16"
 },
 "venue|CA|the international centre|mississauga|on": {
@@ -2751,6 +3517,10 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|2 bros and a box|west lakeland|mn": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|3d cards and collectibles|hartselle|al": {
 "by": "nominatim",
 "lat": 34.443371,
@@ -2761,11 +3531,23 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|95 game center|wilmington|de": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|a g collectibles|rancho cucamonga|ca": {
 "miss": true,
 "on": "2026-12-16"
 },
 "venue|US|a store of fire and dice|lynbrook|ny": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|adventures in comics and games|carmichael|ca": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|aegis creative company flagship|houston|tx": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -2779,11 +3561,41 @@
 "lon": -97.091361,
 "on": "2026-10-21"
 },
+"venue|US|all about games|boise|id": {
+"by": "nominatim",
+"lat": 43.607942,
+"lon": -116.278252,
+"on": "2026-12-16"
+},
+"venue|US|all access cardshop|green bay|wi": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|all cs collectibles|aurora|co": {
+"by": "nominatim",
+"lat": 39.693528,
+"lon": -104.826909,
+"on": "2026-12-16"
+},
+"venue|US|all star sports cards llc|muncie|in": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|all that games and accessories|livonia|mi": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|alliant energy center|madison|wi": {
 "by": "nominatim",
 "lat": 43.044131,
 "lon": -89.380491,
 "on": "2026-10-21"
+},
+"venue|US|alpha omega hobby|quincy|ma": {
+"by": "nominatim",
+"lat": 42.250266,
+"lon": -71.003095,
+"on": "2026-12-16"
 },
 "venue|US|american legion fredericksburg|fredericksburg|va": {
 "by": "nominatim",
@@ -2803,12 +3615,22 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|apollos vault|miami|fl": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|appletown game and hobby|yakima|wa": {
 "miss": true,
 "on": "2026-12-16"
 },
 "venue|US|arkham asylum comics|south daytona|fl": {
 "miss": true,
+"on": "2026-12-16"
+},
+"venue|US|ashenjugg|green bay|wi": {
+"by": "nominatim",
+"lat": 44.542698,
+"lon": -88.04055,
 "on": "2026-12-16"
 },
 "venue|US|at ease games|san diego|ca": {
@@ -2846,6 +3668,14 @@
 "on": "2026-10-21"
 },
 "venue|US|baseball cards and memorabilia|rohnert park|ca": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|battle city gym cards and collectibles|wilmington|il": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|battleground games and hobbies framingham|framingham|ma": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -2891,10 +3721,22 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|board and bevy|kent|oh": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|board game barrister bayshore|bayside|wi": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|board game paradise|redlands|ca": {
 "by": "nominatim",
 "lat": 34.05655,
 "lon": -117.181079,
+"on": "2026-12-16"
+},
+"venue|US|bodachs games|st louis|mo": {
+"miss": true,
 "on": "2026-12-16"
 },
 "venue|US|bona fide comics|hickory|nc": {
@@ -2905,13 +3747,25 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|brazen goat gaming|kutztown|pa": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|brick city and games|the dalles|or": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|buddies collectibles|gardena|ca": {
 "miss": true,
 "on": "2026-12-16"
 },
 "venue|US|c and s companies science and industry building nys fairgrounds|syracuse|ny": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|canadas collectible games|jackson|tn": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|capstone games retail store|cincinnati|oh": {
 "miss": true,
@@ -2921,9 +3775,29 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|card cosmos llc|colorado springs|co": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|card guys sports cards|jasper|in": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|card shop santa clara|santa clara|ca": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|cardatello inc|pocatello|id": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|cardboard games|tustin|ca": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|cardceus|seattle|wa": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|cardshq|atlanta|ga": {
 "by": "nominatim",
@@ -2947,8 +3821,18 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|chaos cards and games|rapid city|sd": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|chaosgames|lowell|ar": {
 "miss": true,
+"on": "2026-12-16"
+},
+"venue|US|chupacabra games|naperville|il": {
+"by": "nominatim",
+"lat": 41.695953,
+"lon": -88.167328,
 "on": "2026-12-16"
 },
 "venue|US|clutch gaming|triadelphia|wv": {
@@ -2965,6 +3849,14 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|coliseum of comics clermont|clermont|fl": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|coliseum of comics east colonial|orlando|fl": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|collectible exchange|rancho cucamonga|ca": {
 "miss": true,
 "on": "2026-12-16"
@@ -2973,10 +3865,26 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|collectors den|culpeper|va": {
+"by": "nominatim",
+"lat": 38.471956,
+"lon": -77.99485,
+"on": "2026-12-16"
+},
+"venue|US|collectors hub laramie|laramie|wy": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|colosseum games|kenosha|wi": {
 "by": "nominatim",
 "lat": 42.565236,
 "lon": -87.877537,
+"on": "2026-12-16"
+},
+"venue|US|comix universe|hanover|pa": {
+"by": "nominatim",
+"lat": 39.824475,
+"lon": -76.994096,
 "on": "2026-12-16"
 },
 "venue|US|common ground games|dallas|tx": {
@@ -2989,7 +3897,25 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|cool stuff games jacksonville|jacksonville|fl": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|cool stuff games maitland|maitland|fl": {
+"by": "nominatim",
+"lat": 28.647971,
+"lon": -81.352517,
+"on": "2026-12-16"
+},
 "venue|US|cosmic collectibles llc|monroe|wi": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|cosmic games|mattoon|il": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|coulee cards and gaming wausau|wausau|wi": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -3003,6 +3929,16 @@
 "lon": -71.158516,
 "on": "2026-10-21"
 },
+"venue|US|d20 comics and games|colleyville|tx": {
+"by": "nominatim",
+"lat": 32.881725,
+"lon": -97.15722,
+"on": "2026-12-16"
+},
+"venue|US|dabbers gaming cafe sandy springs|sandy springs|ga": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|daphne civic center|daphne|al": {
 "by": "nominatim",
 "lat": 30.61703,
@@ -3014,6 +3950,10 @@
 "lat": 36.818311,
 "lon": -76.070892,
 "on": "2026-10-21"
+},
+"venue|US|davids good game cafe|hamden|ct": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|day2|amarillo|tx": {
 "by": "nominatim",
@@ -3027,6 +3967,14 @@
 "lon": -116.242715,
 "on": "2026-12-16"
 },
+"venue|US|decks and dice llc|seneca|sc": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|descent into gaming|bradenton|fl": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|destine fantasy games|alameda|ca": {
 "miss": true,
 "on": "2026-12-16"
@@ -3034,6 +3982,10 @@
 "venue|US|dice and dine|branson|mo": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|dios eclectic treasures|le roy|ny": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|diversions puzzles and games portsmouth nh|portsmouth|nh": {
 "miss": true,
@@ -3043,10 +3995,24 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|dogpatch games|san francisco|ca": {
+"by": "nominatim",
+"lat": 37.758116,
+"lon": -122.389132,
+"on": "2026-12-16"
+},
+"venue|US|double looks games|ellport|pa": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|double midnight comics manchester|manchester|nh": {
 "by": "nominatim",
 "lat": 42.981664,
 "lon": -71.451942,
+"on": "2026-12-16"
+},
+"venue|US|double phoenix games|san antonio|tx": {
+"miss": true,
 "on": "2026-12-16"
 },
 "venue|US|double up games|east ellijay|ga": {
@@ -3077,12 +4043,36 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|dragons lair comics and games millard|omaha|ne": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|drury plaza|short pump|va": {
 "miss": true,
 "on": "2026-10-21"
 },
 "venue|US|dugout sports cards|columbia|mo": {
 "miss": true,
+"on": "2026-12-16"
+},
+"venue|US|duke city games high st|albuquerque|nm": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|duke city games lomas|albuquerque|nm": {
+"by": "nominatim",
+"lat": 35.085073,
+"lon": -106.527681,
+"on": "2026-12-16"
+},
+"venue|US|duke city games santa fe|santa fe|nm": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|dungeon gaming|marion|in": {
+"by": "nominatim",
+"lat": 40.542367,
+"lon": -85.67435,
 "on": "2026-12-16"
 },
 "venue|US|dungeons and dugouts llc|gillette|wy": {
@@ -3099,7 +4089,21 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|dynasty toys and collectibles|rolla|mo": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|east coast gamers|toms river|nj": {
+"by": "nominatim",
+"lat": 39.952583,
+"lon": -74.19808,
+"on": "2026-12-16"
+},
 "venue|US|eds cards and collectibles|trexlertown|pa": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|el cardboard tcg lounge|pawtucket|ri": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -3115,6 +4119,10 @@
 "by": "nominatim",
 "lat": 38.881788,
 "lon": -104.755622,
+"on": "2026-12-16"
+},
+"venue|US|epic collectibles|worth|il": {
+"miss": true,
 "on": "2026-12-16"
 },
 "venue|US|excel rc and hobbies|garden city|mi": {
@@ -3138,6 +4146,10 @@
 "venue|US|fairfield county fair grounds ed sands building|lancaster|oh": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|family cards and games|margate|fl": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|final boss llc|culpeper|va": {
 "miss": true,
@@ -3205,7 +4217,27 @@
 "lon": -77.579112,
 "on": "2026-10-21"
 },
+"venue|US|fourcorners comics and games hanover|gettysburg|pa": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|fox den board game cafe|burnsville|mn": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|fun n games hobby shoppe|blacksburg|va": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|funtime toys and gifts|yelm|wa": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|galactic gamez|fort worth|tx": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|galaxy comics llc dba galaxy comics games and more|stevens point|wi": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -3229,6 +4261,14 @@
 "lon": -80.01694,
 "on": "2026-12-16"
 },
+"venue|US|game day geek|stamford|tx": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|game empire inc|san diego|ca": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|game grid idaho falls|idaho falls|id": {
 "miss": true,
 "on": "2026-10-21"
@@ -3241,6 +4281,12 @@
 },
 "venue|US|game guys|houston|tx": {
 "miss": true,
+"on": "2026-12-16"
+},
+"venue|US|game haven herriman|herriman|ut": {
+"by": "nominatim",
+"lat": 40.536079,
+"lon": -112.016954,
 "on": "2026-12-16"
 },
 "venue|US|game haven west jordan|west jordan|ut": {
@@ -3271,6 +4317,22 @@
 "lon": -90.351719,
 "on": "2026-10-21"
 },
+"venue|US|game o storus|largo|fl": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|game on hastings|hastings|ne": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|game quest gaming meno|menomonie|wi": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|game realm north logan|logan|ut": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|game theory duraleigh|raleigh|nc": {
 "by": "nominatim",
 "lat": 35.858706,
@@ -3280,6 +4342,10 @@
 "venue|US|game time sports and fitness|lowell|ma": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|game universe brookfield|brookfield|wi": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|game vault el paso|el paso|tx": {
 "by": "nominatim",
@@ -3303,6 +4369,10 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|gamers asylum|ogden|ut": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|gamers corps ellicott city md|ellicott city|md": {
 "by": "nominatim",
 "lat": 39.267282,
@@ -3317,9 +4387,19 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|gamers cove|phoenix|az": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|gamers guild north phoenix|phoenix|az": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|gamers haven|parma heights|oh": {
+"by": "nominatim",
+"lat": 41.382045,
+"lon": -81.779515,
+"on": "2026-12-16"
 },
 "venue|US|gamers n geeks|mobile|al": {
 "miss": true,
@@ -3333,11 +4413,35 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|games king|sioux city|ia": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|gamescapesf|san francisco|ca": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|gaming giant|fairfax|va": {
 "by": "nominatim",
 "lat": 38.847671,
 "lon": -77.306019,
 "on": "2026-10-21"
+},
+"venue|US|gather round games|fairlawn|oh": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|geek city games and comics|north liberty|ia": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|geek geek nerd nerd games|redmond|or": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|geek shack|las cruces|nm": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|geeks united|orlando|fl": {
 "miss": true,
@@ -3361,10 +4465,28 @@
 "lon": -84.499395,
 "on": "2026-12-16"
 },
+"venue|US|gnome games green bay east|green bay|wi": {
+"by": "nominatim",
+"lat": 44.494414,
+"lon": -87.985569,
+"on": "2026-12-16"
+},
+"venue|US|goblin king games|ocala|fl": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|gold and glory gaming|broadview heights|oh": {
 "by": "nominatim",
 "lat": 41.348342,
 "lon": -81.683036,
+"on": "2026-12-16"
+},
+"venue|US|gold country games|sonora|ca": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|golden lair games lapeer|lapeer|mi": {
+"miss": true,
 "on": "2026-12-16"
 },
 "venue|US|good game|waterloo|ia": {
@@ -3378,6 +4500,10 @@
 "venue|US|graham building nc state fairgrounds|raleigh|nc": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|grail and grade llc|los angeles|ca": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|grand line collectibles|blountville|tn": {
 "miss": true,
@@ -3457,6 +4583,12 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|heart of gold games|longmont|co": {
+"by": "nominatim",
+"lat": 40.153698,
+"lon": -105.108094,
+"on": "2026-12-16"
+},
 "venue|US|hearthside games|west jordan|ut": {
 "by": "nominatim",
 "lat": 40.62789,
@@ -3480,6 +4612,10 @@
 "lat": 35.709139,
 "lon": -81.303938,
 "on": "2026-10-21"
+},
+"venue|US|hill top collectibles|carrollton|tx": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|hobbytown lincoln|lincoln|ne": {
 "by": "nominatim",
@@ -3541,6 +4677,10 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|im board games and family fun sun prairie|sun prairie|wi": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|impact gaming center|fairview heights|il": {
 "miss": true,
 "on": "2026-12-16"
@@ -3553,6 +4693,10 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|j and j gaming factory|glendale|az": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|j and l games|kelso|wa": {
 "by": "nominatim",
 "lat": 46.139326,
@@ -3563,11 +4707,29 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|jaf comics|bethlehem|pa": {
+"by": "nominatim",
+"lat": 40.690866,
+"lon": -75.335485,
+"on": "2026-12-16"
+},
+"venue|US|jawbreakers card shop|shelby|mi": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|jcs card games to go|madison|al": {
 "miss": true,
 "on": "2026-12-16"
 },
 "venue|US|jerseys cards and comics llc|hampton|va": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|jjs collectibles|garden grove|ca": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|johnnybs cards comics and sports|lakeland|fl": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -3579,6 +4741,14 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|kaos gamer lounge|margate|fl": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|kassars games|morgantown|wv": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|kay bailey convention center|dallas|tx": {
 "miss": true,
 "on": "2026-10-21"
@@ -3587,7 +4757,29 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|keystone cards and games|sayre|pa": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|keystone games|uniontown|pa": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|kings collectible cards|yorba linda|ca": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|kingslayer games oceanside|oceanside|ca": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|kirwans game store|catskill|ny": {
+"by": "nominatim",
+"lat": 42.218622,
+"lon": -73.865488,
+"on": "2026-12-16"
+},
+"venue|US|kitchen table cards and games|hurricane|wv": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -3603,7 +4795,29 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|knowwhere toys comics and games|hialeah|fl": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|kraken dice|chula vista|ca": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|krypton comics|omaha|ne": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|kyros cards llc|yakima|wa": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|lake hartwell collectibles|hartwell|ga": {
+"by": "nominatim",
+"lat": 34.353559,
+"lon": -82.93195,
+"on": "2026-12-16"
+},
+"venue|US|landfall outpost|newport|tn": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -3613,10 +4827,24 @@
 "lon": -115.15018,
 "on": "2026-10-21"
 },
+"venue|US|last stand collectibles|yakima|wa": {
+"by": "nominatim",
+"lat": 46.584461,
+"lon": -120.606091,
+"on": "2026-12-16"
+},
 "venue|US|layton gaming|altamonte springs|fl": {
 "by": "nominatim",
 "lat": 28.662221,
 "lon": -81.35333,
+"on": "2026-12-16"
+},
+"venue|US|lenlock hobbies|anniston|al": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|level up games johns creek|alpharetta|ga": {
+"miss": true,
 "on": "2026-12-16"
 },
 "venue|US|little big wars|fargo|nd": {
@@ -3625,6 +4853,10 @@
 "lon": -96.820105,
 "on": "2026-10-21"
 },
+"venue|US|little spectacles cards and collectibles|las vegas|nv": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|livonia elks lodge|livonia|mi": {
 "by": "nominatim",
 "lat": 42.368314,
@@ -3632,6 +4864,10 @@
 "on": "2026-10-21"
 },
 "venue|US|locools|west frankfort|il": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|lonestar pack breaks|carrollton|tx": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -3663,6 +4899,16 @@
 "lon": -96.68282,
 "on": "2026-10-21"
 },
+"venue|US|mav collectibles|montgomery|tx": {
+"by": "nominatim",
+"lat": 30.386382,
+"lon": -95.666548,
+"on": "2026-12-16"
+},
+"venue|US|maximum comics northwest|las vegas|nv": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|medusa gaming|plattsburgh|ny": {
 "miss": true,
 "on": "2026-12-16"
@@ -3693,6 +4939,10 @@
 "lon": -77.600841,
 "on": "2026-10-21"
 },
+"venue|US|miniature market cave springs|st peters|mo": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|miniature market rock hill|saint louis|mo": {
 "miss": true,
 "on": "2026-12-16"
@@ -3704,6 +4954,10 @@
 "on": "2026-10-21"
 },
 "venue|US|mischiefs den|pearisburg|va": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|miss play tcg|diamond bar|ca": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -3751,6 +5005,10 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|moonshot games|noblesville|in": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|moorestown mall|moorestown|nj": {
 "miss": true,
 "on": "2026-10-21"
@@ -3759,10 +5017,30 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|motor city gaming|chesterfield|mi": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|mox boarding house|seattle|wa": {
+"by": "nominatim",
+"lat": 47.664987,
+"lon": -122.38047,
+"on": "2026-12-16"
+},
 "venue|US|mox chandler|chandler|az": {
 "by": "nominatim",
 "lat": 33.326909,
 "lon": -111.85827,
+"on": "2026-12-16"
+},
+"venue|US|mox valley games|springfield|or": {
+"by": "nominatim",
+"lat": 44.063664,
+"lon": -123.025236,
+"on": "2026-12-16"
+},
+"venue|US|mrc card shop|findlay|oh": {
+"miss": true,
 "on": "2026-12-16"
 },
 "venue|US|mystic fortress games llc|waconia|mn": {
@@ -3779,6 +5057,14 @@
 "lon": -73.580664,
 "on": "2026-12-16"
 },
+"venue|US|natural twenty games|henderson|nv": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|nerdz with money|zephyrhills|fl": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|next level games|muncie|in": {
 "miss": true,
 "on": "2026-10-21"
@@ -3786,6 +5072,10 @@
 "venue|US|nexus|waco|tx": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|nine realms comics and gaming|akron|oh": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|ninjacat card shop|naperville|il": {
 "by": "nominatim",
@@ -3807,6 +5097,10 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|northeast games and hobbies|agawam|ma": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|not just gamin|greer|sc": {
 "by": "nominatim",
 "lat": 34.937395,
@@ -3816,6 +5110,10 @@
 "venue|US|nys fairgrounds horticulture building|syracuse|ny": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|old school gaming|maumee|oh": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|omars world of comics|lexington|ma": {
 "miss": true,
@@ -3829,6 +5127,10 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|once upon a memory treasures|palmer|ma": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|orange county convention center|orlando|fl": {
 "by": "nominatim",
 "lat": 28.424724,
@@ -3838,6 +5140,14 @@
 "venue|US|osceola heritage park|kissimmee|fl": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|over the top games|moline|il": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|owl central games|millersville|pa": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|pack rat gaming|enfield|ct": {
 "miss": true,
@@ -3877,6 +5187,16 @@
 "lon": -87.837888,
 "on": "2026-10-21"
 },
+"venue|US|pastimes|niles|il": {
+"by": "nominatim",
+"lat": 42.049244,
+"lon": -87.837888,
+"on": "2026-12-16"
+},
+"venue|US|pcb hobby pcb|panama city beach|fl": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|pennsylvania convention center|philadelphia|pa": {
 "by": "nominatim",
 "lat": 39.955107,
@@ -3889,9 +5209,23 @@
 "lon": -116.392129,
 "on": "2026-10-21"
 },
+"venue|US|phoenix gaming lounge|phoenix|az": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|pink elephant games and cafe|wichita|ks": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|play unplugged|ashland|wi": {
+"by": "nominatim",
+"lat": 46.590461,
+"lon": -90.886147,
+"on": "2026-12-16"
+},
+"venue|US|playnow westborough|northborough|ma": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|pokefit trading|orlando|fl": {
 "by": "nominatim",
@@ -3914,6 +5248,10 @@
 "venue|US|primal nerds|yukon|ok": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|print and play|palmerton|pa": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|pro play games|miami|fl": {
 "miss": true,
@@ -3947,13 +5285,25 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|refined gaming llc|toledo|oh": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|replay gaming|cedar rapids|ia": {
 "by": "nominatim",
 "lat": 41.99082,
 "lon": -91.660766,
 "on": "2026-12-16"
 },
+"venue|US|retro replay|provo|ut": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|rets card utopia llc|rome|ny": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|ridin high cards|marysville|oh": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -3966,6 +5316,10 @@
 "venue|US|rivals gaming|mishawaka|in": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|rng therapy card lounge|san jose|ca": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|robo hunters|chino hills|ca": {
 "by": "nominatim",
@@ -4023,6 +5377,10 @@
 "lon": -94.425969,
 "on": "2026-12-16"
 },
+"venue|US|shenanigans gaming llc|san antonio|tx": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|sheraton baltimore north|towson|md": {
 "miss": true,
 "on": "2026-10-21"
@@ -4037,6 +5395,14 @@
 "lon": -96.750068,
 "on": "2026-10-21"
 },
+"venue|US|sip and play boardgame cafe|brooklyn|ny": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|six feet under games|gap|pa": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|slick mimics|appleton|wi": {
 "miss": true,
 "on": "2026-10-21"
@@ -4046,6 +5412,10 @@
 "on": "2026-12-16"
 },
 "venue|US|solz gaming and collectibles llc|maplewood|mn": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|somersworth diversions puzzles and games|somersworth|nh": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -4081,11 +5451,33 @@
 "miss": true,
 "on": "2026-10-21"
 },
+"venue|US|summit comics and games lansing|lansing|mi": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|super duper trading cards|oroville|ca": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|super games inc|alpharetta|ga": {
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|sweets and geeks|medina|oh": {
+"by": "nominatim",
+"lat": 41.136049,
+"lon": -81.858802,
+"on": "2026-12-16"
+},
+"venue|US|sylvan factory|ann arbor|mi": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|table top tournaments|crystal|mn": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|tabletop cincy|beckett ridge|oh": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -4137,11 +5529,19 @@
 "lon": -120.483292,
 "on": "2026-12-16"
 },
+"venue|US|the arena|jackson|mi": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|the bearded dragon|bernardsville|nj": {
 "by": "nominatim",
 "lat": 40.723804,
 "lon": -74.573458,
 "on": "2026-10-21"
+},
+"venue|US|the castle games|seymour|in": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|the collective comics and games|altamonte springs|fl": {
 "miss": true,
@@ -4151,6 +5551,18 @@
 "by": "nominatim",
 "lat": 39.703445,
 "lon": -75.111551,
+"on": "2026-12-16"
+},
+"venue|US|the crafty gamer|winter park|fl": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|the deck depot trading card lounge|colorado springs|co": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|the dragons vault of nj llc dba the dragons vault|vineland|nj": {
+"miss": true,
 "on": "2026-12-16"
 },
 "venue|US|the forge games and hobbies|charlottesville|va": {
@@ -4171,6 +5583,20 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|the game collective llc|oregon|oh": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|the game reserve 2 0|somerset|ma": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|the game store va|warrenton|va": {
+"by": "nominatim",
+"lat": 38.730054,
+"lon": -77.799722,
+"on": "2026-12-16"
+},
 "venue|US|the gamers haven|spokane|wa": {
 "miss": true,
 "on": "2026-10-21"
@@ -4184,6 +5610,26 @@
 "lat": 37.990378,
 "lon": -87.493969,
 "on": "2026-10-21"
+},
+"venue|US|the gathering place abilene|abilene|tx": {
+"by": "nominatim",
+"lat": 32.426947,
+"lon": -99.788445,
+"on": "2026-12-16"
+},
+"venue|US|the gilded dragon|wilson|nc": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|the griffons court games and collectibles|leonardtown|md": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|the guardtower|hilliard|oh": {
+"by": "nominatim",
+"lat": 39.995088,
+"lon": -83.153603,
+"on": "2026-12-16"
 },
 "venue|US|the guild game and hobby|fairfax|va": {
 "by": "nominatim",
@@ -4205,6 +5651,10 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|the pop shop|sandusky|oh": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|the side deck gaming cafe columbia|columbia|sc": {
 "miss": true,
 "on": "2026-12-04"
@@ -4221,6 +5671,10 @@
 "lon": -85.996489,
 "on": "2026-10-21"
 },
+"venue|US|the wandering mystic|kingwood|tx": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|the wizards wagon|st louis|mo": {
 "by": "nominatim",
 "lat": 38.655189,
@@ -4230,6 +5684,14 @@
 "venue|US|thompsons point|portland|me": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|three ws tcg and more|lockport|ny": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|through the decades sports cards and gaming|louisville|ky": {
+"miss": true,
+"on": "2026-12-16"
 },
 "venue|US|titan games decatur|decatur|il": {
 "miss": true,
@@ -4259,6 +5721,10 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|triangle area trading cards|raleigh|nc": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|triple crown pavilion|louisville|ky": {
 "miss": true,
 "on": "2026-10-21"
@@ -4271,7 +5737,17 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|two pair collectibles|easton|md": {
+"by": "nominatim",
+"lat": 38.77466,
+"lon": -76.054833,
+"on": "2026-12-16"
+},
 "venue|US|underground cards and disc shop|forest|va": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|unplugged tabletop|collierville|tn": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -4285,12 +5761,22 @@
 "lon": -77.17862,
 "on": "2026-12-16"
 },
+"venue|US|voss media board game cafe|galesburg|mi": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|waldorf old school|waldorf|md": {
 "miss": true,
 "on": "2026-10-21"
 },
 "venue|US|war room hobbies|memphis|tn": {
 "miss": true,
+"on": "2026-12-16"
+},
+"venue|US|waterloo games|mechanicsville|va": {
+"by": "nominatim",
+"lat": 37.605716,
+"lon": -77.37021,
 "on": "2026-12-16"
 },
 "venue|US|we geek together|provo|ut": {
@@ -4309,7 +5795,19 @@
 "lon": -73.832667,
 "on": "2026-10-21"
 },
+"venue|US|wizards asylum ict dba wizards alley|wichita|ks": {
+"miss": true,
+"on": "2026-12-16"
+},
 "venue|US|wolcow gaming|alpharetta|ga": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|wolf den gaming|boerne|tx": {
+"miss": true,
+"on": "2026-12-16"
+},
+"venue|US|wulf gaming hudsonville|hudsonville|mi": {
 "miss": true,
 "on": "2026-12-16"
 },
@@ -4320,6 +5818,12 @@
 "venue|US|zenergy gamers|goose creek|sc": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|zeppelin comics|benicia|ca": {
+"by": "nominatim",
+"lat": 38.052032,
+"lon": -122.157137,
+"on": "2026-12-16"
 },
 "venue|US|zioras clubhouse|spokane|wa": {
 "miss": true,

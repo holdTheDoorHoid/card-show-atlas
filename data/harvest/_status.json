@@ -16,7 +16,7 @@
   "lorcana_playhub": {
     "date": "2026-12-16",
     "message": "",
-    "records": 26,
+    "records": 28,
     "skipped": 0,
     "status": "ok"
   },
@@ -29,10 +29,10 @@
   },
   "pokemon_championships": {
     "date": "2026-12-16",
-    "message": "",
-    "records": 6,
+    "message": "fetch failed: robots.txt for www.trainerchampionships.com does not allow /event-sitemap.xml. Not fetched.",
+    "records": 0,
     "skipped": 0,
-    "status": "ok"
+    "status": "error"
   },
   "riftbound_locator": {
     "date": "2026-12-16",
@@ -50,9 +50,9 @@
   },
   "yugioh_events": {
     "date": "2026-12-16",
-    "message": "",
+    "message": "fetch failed: https://www.yugioh-card.com/en/events/ answered HTTP 403",
     "records": 0,
     "skipped": 0,
-    "status": "ok"
+    "status": "error"
   }
 }
