@@ -1,58 +1,58 @@
 {
   "collectacon": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "message": "",
     "records": 1,
     "skipped": 0,
     "status": "ok"
   },
   "limitless_results": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "message": "",
     "records": 80,
     "skipped": 0,
     "status": "ok"
   },
   "lorcana_playhub": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "message": "",
-    "records": 28,
+    "records": 36,
     "skipped": 0,
     "status": "ok"
   },
   "mtg_premier": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "message": "",
     "records": 6,
     "skipped": 0,
     "status": "ok"
   },
   "pokemon_championships": {
-    "date": "2026-12-16",
-    "message": "fetch failed: robots.txt for www.trainerchampionships.com does not allow /event-sitemap.xml. Not fetched.",
-    "records": 0,
+    "date": "2026-12-17",
+    "message": "",
+    "records": 6,
     "skipped": 0,
-    "status": "error"
+    "status": "ok"
   },
   "riftbound_locator": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "message": "LayoutChanged: riftbound_locator: the page https://api.cloudflare.riftbound.uvsgames.com/hydraproxy/api/v2/events/ no longer looks as expected (upcoming events for the US and Canada); found none at all. The layout may have changed, so nothing was written and the last good file was kept.",
     "records": 0,
     "skipped": 0,
     "status": "error"
   },
   "swu_calendar": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "message": "LayoutChanged: swu_calendar: the page https://starwarsunlimited.com/organized-play-calendar no longer looks as expected (accordions named Planetary Qualifiers, Sector Qualifiers and Regional Championships); found sections []. The layout may have changed, so nothing was written and the last good file was kept.",
     "records": 0,
     "skipped": 0,
     "status": "error"
   },
   "yugioh_events": {
-    "date": "2026-12-16",
-    "message": "fetch failed: https://www.yugioh-card.com/en/events/ answered HTTP 403",
+    "date": "2026-12-17",
+    "message": "",
     "records": 0,
     "skipped": 0,
-    "status": "error"
+    "status": "ok"
   }
 }
