@@ -1,55 +1,55 @@
 {
   "collectacon": {
-    "date": "2026-12-20",
-    "message": "",
-    "records": 1,
+    "date": "2026-12-21",
+    "message": "LayoutChanged: collectacon: the page https://collectaconusa.com/ no longer looks as expected (a tour section (id=events) with a link and a show banner for each show); found no show links. The layout may have changed, so nothing was written and the last good file was kept.",
+    "records": 0,
     "skipped": 0,
-    "status": "ok"
+    "status": "error"
   },
   "limitless_results": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "message": "",
     "records": 80,
     "skipped": 0,
     "status": "ok"
   },
   "lorcana_playhub": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "message": "",
-    "records": 22,
+    "records": 19,
     "skipped": 0,
     "status": "ok"
   },
   "mtg_premier": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "message": "",
     "records": 6,
     "skipped": 0,
     "status": "ok"
   },
   "pokemon_championships": {
-    "date": "2026-12-20",
-    "message": "fetch failed: robots.txt for www.trainerchampionships.com does not allow /event-sitemap.xml. Not fetched.",
-    "records": 0,
+    "date": "2026-12-21",
+    "message": "",
+    "records": 6,
     "skipped": 0,
-    "status": "error"
+    "status": "ok"
   },
   "riftbound_locator": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "message": "LayoutChanged: riftbound_locator: the page https://api.cloudflare.riftbound.uvsgames.com/hydraproxy/api/v2/events/ no longer looks as expected (upcoming events for the US and Canada); found none at all. The layout may have changed, so nothing was written and the last good file was kept.",
     "records": 0,
     "skipped": 0,
     "status": "error"
   },
   "swu_calendar": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "message": "LayoutChanged: swu_calendar: the page https://starwarsunlimited.com/organized-play-calendar no longer looks as expected (accordions named Planetary Qualifiers, Sector Qualifiers and Regional Championships); found sections []. The layout may have changed, so nothing was written and the last good file was kept.",
     "records": 0,
     "skipped": 0,
     "status": "error"
   },
   "yugioh_events": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "message": "",
     "records": 0,
     "skipped": 0,
