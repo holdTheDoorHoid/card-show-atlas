@@ -3145,6 +3145,12 @@
 "lon": -74.19014,
 "on": "2026-12-19"
 },
+"city|US|fort lupton|co": {
+"by": "nominatim",
+"lat": 40.084705,
+"lon": -104.813027,
+"on": "2026-12-24"
+},
 "city|US|fort payne|al": {
 "by": "nominatim",
 "lat": 34.444255,
@@ -5375,6 +5381,12 @@
 "lon": -80.287209,
 "on": "2026-12-23"
 },
+"city|US|pembroke|ga": {
+"by": "nominatim",
+"lat": 32.136033,
+"lon": -81.622057,
+"on": "2026-12-24"
+},
 "city|US|pensacola|fl": {
 "by": "nominatim",
 "lat": 30.421309,
@@ -5806,6 +5818,12 @@
 "lat": 32.976104,
 "lon": -96.331334,
 "on": "2026-12-20"
+},
+"city|US|roy|ut": {
+"by": "nominatim",
+"lat": 41.171536,
+"lon": -112.027374,
+"on": "2026-12-24"
 },
 "city|US|s chesterfld|va": {
 "miss": true,
@@ -6554,6 +6572,12 @@
 "lat": 29.548007,
 "lon": -98.291123,
 "on": "2026-12-18"
+},
+"city|US|upper lake|ca": {
+"by": "nominatim",
+"lat": 39.164613,
+"lon": -122.910551,
+"on": "2026-12-24"
 },
 "city|US|valencia|ca": {
 "by": "nominatim",
@@ -8235,6 +8259,10 @@
 "miss": true,
 "on": "2026-12-19"
 },
+"venue|US|animekingdom|sparks|nv": {
+"miss": true,
+"on": "2026-12-24"
+},
 "venue|US|ants beer cave|austin|tx": {
 "miss": true,
 "on": "2026-12-20"
@@ -9564,6 +9592,10 @@
 "lat": 37.790935,
 "lon": -81.171749,
 "on": "2026-12-16"
+},
+"venue|US|dragons den|upper lake|ca": {
+"miss": true,
+"on": "2026-12-24"
 },
 "venue|US|dragons hoard|greensboro|nc": {
 "by": "nominatim",
@@ -12399,6 +12431,12 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|noggin games|cedar city|ut": {
+"by": "nominatim",
+"lat": 37.679441,
+"lon": -113.060833,
+"on": "2026-12-24"
+},
 "venue|US|nola tcg experience|metairie|la": {
 "miss": true,
 "on": "2026-12-18"
@@ -13179,6 +13217,10 @@
 "miss": true,
 "on": "2026-12-20"
 },
+"venue|US|sentinel hobby and games|san antonio|tx": {
+"miss": true,
+"on": "2026-12-24"
+},
 "venue|US|serenity hobbies norwich|norwich|ny": {
 "by": "nominatim",
 "lat": 42.530841,
@@ -13891,6 +13933,10 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|the game cellar|temple city|ca": {
+"miss": true,
+"on": "2026-12-24"
+},
 "venue|US|the game chest irvine|irvine|ca": {
 "miss": true,
 "on": "2026-12-16"
@@ -14157,6 +14203,10 @@
 "miss": true,
 "on": "2026-12-18"
 },
+"venue|US|the queens realm|roy|ut": {
+"miss": true,
+"on": "2026-12-24"
+},
 "venue|US|the sanctum tabletop gaming emporium|racine|wi": {
 "by": "nominatim",
 "lat": 42.718353,
@@ -14402,6 +14452,10 @@
 "venue|US|tks boba and creamery|las vegas|nv": {
 "miss": true,
 "on": "2026-12-22"
+},
+"venue|US|to the moon gaming and gifts|fort lupton|co": {
+"miss": true,
+"on": "2026-12-24"
 },
 "venue|US|tokyo toybox|hendersonville|nc": {
 "miss": true,
@@ -14860,6 +14914,10 @@
 "lat": 37.078649,
 "lon": -88.689548,
 "on": "2026-12-17"
+},
+"venue|US|woodzshacktcg|pembroke|ga": {
+"miss": true,
+"on": "2026-12-24"
 },
 "venue|US|worldclasscards green bay|green bay|wi": {
 "miss": true,
