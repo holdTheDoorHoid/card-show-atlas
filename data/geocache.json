@@ -1453,6 +1453,12 @@
 "lon": -73.421698,
 "on": "2026-10-21"
 },
+"city|CA|saint jean sur richelieu|qc": {
+"by": "nominatim",
+"lat": 45.305688,
+"lon": -73.25334,
+"on": "2026-12-25"
+},
 "city|CA|saint jerome|qc": {
 "by": "nominatim",
 "lat": 45.77804,
@@ -1548,6 +1554,12 @@
 "lat": 46.055495,
 "lon": -71.959859,
 "on": "2026-12-17"
+},
+"city|CA|victoria|bc": {
+"by": "nominatim",
+"lat": 48.428318,
+"lon": -123.364953,
+"on": "2026-12-25"
 },
 "city|CA|waterloo|on": {
 "by": "nominatim",
@@ -1722,6 +1734,12 @@
 "lat": 44.261397,
 "lon": -88.406974,
 "on": "2026-10-21"
+},
+"city|US|arcadia|ca": {
+"by": "nominatim",
+"lat": 34.136207,
+"lon": -118.04015,
+"on": "2026-12-25"
 },
 "city|US|arlington|tx": {
 "by": "nominatim",
@@ -2247,6 +2265,12 @@
 "lon": -76.508112,
 "on": "2026-12-20"
 },
+"city|US|camden|tn": {
+"by": "nominatim",
+"lat": 36.058949,
+"lon": -88.097815,
+"on": "2026-12-25"
+},
 "city|US|canandaigua|ny": {
 "by": "nominatim",
 "lat": 42.885858,
@@ -2294,6 +2318,12 @@
 "lat": 39.166326,
 "lon": -119.767037,
 "on": "2026-12-17"
+},
+"city|US|carver|ma": {
+"by": "nominatim",
+"lat": 41.889442,
+"lon": -70.76933,
+"on": "2026-12-25"
 },
 "city|US|cary|il": {
 "by": "nominatim",
@@ -2994,6 +3024,12 @@
 "lat": 40.863953,
 "lon": -80.258951,
 "on": "2026-12-16"
+},
+"city|US|elyria|oh": {
+"by": "nominatim",
+"lat": 41.367319,
+"lon": -82.107358,
+"on": "2026-12-25"
 },
 "city|US|enfield|ct": {
 "by": "nominatim",
@@ -6087,6 +6123,12 @@
 "lon": -86.363963,
 "on": "2026-12-16"
 },
+"city|US|shillington|pa": {
+"by": "nominatim",
+"lat": 40.30787,
+"lon": -75.96549,
+"on": "2026-12-25"
+},
 "city|US|shorewood|wi": {
 "by": "nominatim",
 "lat": 43.088396,
@@ -7151,6 +7193,10 @@
 "miss": true,
 "on": "2026-12-18"
 },
+"venue|CA|atelier escaparium|laval|qc": {
+"miss": true,
+"on": "2026-12-25"
+},
 "venue|CA|aux 2 legendes inc|saguenay|qc": {
 "miss": true,
 "on": "2026-12-23"
@@ -7278,6 +7324,10 @@
 "venue|CA|colossal cards and collectables ltd|courtenay|bc": {
 "miss": true,
 "on": "2026-12-16"
+},
+"venue|CA|colossal cards and collectables|victoria|bc": {
+"miss": true,
+"on": "2026-12-25"
 },
 "venue|CA|comic readers|medicine hat|ab": {
 "miss": true,
@@ -7821,6 +7871,10 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|CA|the cards vault|montreal|qc": {
+"miss": true,
+"on": "2026-12-25"
+},
 "venue|CA|the connection games|vancouver|bc": {
 "by": "nominatim",
 "lat": 49.257722,
@@ -7965,6 +8019,10 @@
 "miss": true,
 "on": "2026-12-18"
 },
+"venue|CA|zone collection|saint jean sur richelieu|qc": {
+"miss": true,
+"on": "2026-12-25"
+},
 "venue|US|1 stop card shop|hillsboro|or": {
 "by": "nominatim",
 "lat": 45.514253,
@@ -7998,6 +8056,10 @@
 "lat": 34.443371,
 "lon": -86.934965,
 "on": "2026-10-21"
+},
+"venue|US|424 collectibles|los angeles|ca": {
+"miss": true,
+"on": "2026-12-25"
 },
 "venue|US|4gs games|augusta|ga": {
 "miss": true,
@@ -8039,6 +8101,12 @@
 "lon": -92.10206,
 "on": "2026-12-19"
 },
+"venue|US|a and h games ruston|ruston|la": {
+"by": "nominatim",
+"lat": 32.542774,
+"lon": -92.636868,
+"on": "2026-12-25"
+},
 "venue|US|a and n collectibles|san dimas|ca": {
 "miss": true,
 "on": "2026-12-18"
@@ -8076,6 +8144,10 @@
 "venue|US|ac gaming space|plattsburgh|ny": {
 "miss": true,
 "on": "2026-12-20"
+},
+"venue|US|acme comics and collectibles|sioux city|ia": {
+"miss": true,
+"on": "2026-12-25"
 },
 "venue|US|acs hobbies|monroeville|pa": {
 "by": "nominatim",
@@ -8751,6 +8823,10 @@
 "miss": true,
 "on": "2026-12-22"
 },
+"venue|US|camden cards|camden|tn": {
+"miss": true,
+"on": "2026-12-25"
+},
 "venue|US|campaign plus|burlington|wi": {
 "miss": true,
 "on": "2026-12-20"
@@ -9239,6 +9315,10 @@
 "miss": true,
 "on": "2026-12-19"
 },
+"venue|US|cosmic collectibles 801|clearfield|ut": {
+"miss": true,
+"on": "2026-12-25"
+},
 "venue|US|cosmic collectibles llc|monroe|wi": {
 "miss": true,
 "on": "2026-12-16"
@@ -9352,6 +9432,10 @@
 "venue|US|d20 gaming llc|eau claire|wi": {
 "miss": true,
 "on": "2026-12-18"
+},
+"venue|US|da planet|honolulu|hi": {
+"miss": true,
+"on": "2026-12-25"
 },
 "venue|US|dabbers gaming cafe decatur|decatur|ga": {
 "miss": true,
@@ -9522,6 +9606,10 @@
 "venue|US|divine gamez|walpole|ma": {
 "miss": true,
 "on": "2026-12-21"
+},
+"venue|US|divine realm|elyria|oh": {
+"miss": true,
+"on": "2026-12-25"
 },
 "venue|US|djs collectible shoppe|hanford|ca": {
 "miss": true,
@@ -9704,6 +9792,10 @@
 "venue|US|dwarf and doom|arlington|wa": {
 "miss": true,
 "on": "2026-12-19"
+},
+"venue|US|dxn provisions|arcadia|ca": {
+"miss": true,
+"on": "2026-12-25"
 },
 "venue|US|dyersville comics and games|dyersville|ia": {
 "miss": true,
@@ -11369,6 +11461,10 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|immaculate trading cards gach express|shillington|pa": {
+"miss": true,
+"on": "2026-12-25"
+},
 "venue|US|immortals inc llc|rocky river|oh": {
 "miss": true,
 "on": "2026-12-17"
@@ -11414,6 +11510,10 @@
 "venue|US|its time sports cards tcg and esports|agoura hills|ca": {
 "miss": true,
 "on": "2026-12-17"
+},
+"venue|US|izzis gym|sioux falls|sd": {
+"miss": true,
+"on": "2026-12-25"
 },
 "venue|US|j and j gaming factory|glendale|az": {
 "miss": true,
@@ -13119,6 +13219,10 @@
 "miss": true,
 "on": "2026-12-18"
 },
+"venue|US|round table games|carver|ma": {
+"miss": true,
+"on": "2026-12-25"
+},
 "venue|US|round table games|idaho falls|id": {
 "by": "nominatim",
 "lat": 43.489934,
@@ -13907,6 +14011,10 @@
 "miss": true,
 "on": "2026-12-22"
 },
+"venue|US|the flo go shop|lakeland|fl": {
+"miss": true,
+"on": "2026-12-25"
+},
 "venue|US|the forge games and hobbies|charlottesville|va": {
 "miss": true,
 "on": "2026-12-16"
@@ -14548,6 +14656,10 @@
 "venue|US|trade shop|crossroads|tx": {
 "miss": true,
 "on": "2026-12-19"
+},
+"venue|US|trademark cards and collectibles|killeen|tx": {
+"miss": true,
+"on": "2026-12-25"
 },
 "venue|US|trading card attic|south daytona|fl": {
 "miss": true,
