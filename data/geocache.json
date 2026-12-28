@@ -3175,11 +3175,23 @@
 "lon": -85.855216,
 "on": "2026-12-19"
 },
+"city|US|erin|tn": {
+"by": "nominatim",
+"lat": 36.318583,
+"lon": -87.693898,
+"on": "2026-12-28"
+},
 "city|US|escondido|ca": {
 "by": "nominatim",
 "lat": 33.121675,
 "lon": -117.081485,
 "on": "2026-12-19"
+},
+"city|US|eureka|ca": {
+"by": "nominatim",
+"lat": 40.801875,
+"lon": -124.170756,
+"on": "2026-12-28"
 },
 "city|US|evansville|in": {
 "by": "nominatim",
@@ -5507,6 +5519,12 @@
 "lon": -81.379045,
 "on": "2026-10-21"
 },
+"city|US|ormond beach|fl": {
+"by": "nominatim",
+"lat": 29.285413,
+"lon": -81.055792,
+"on": "2026-12-28"
+},
 "city|US|oroville|ca": {
 "by": "nominatim",
 "lat": 39.513775,
@@ -6464,6 +6482,12 @@
 "lat": 33.857328,
 "lon": -84.019911,
 "on": "2026-12-17"
+},
+"city|US|somerset|ky": {
+"by": "nominatim",
+"lat": 37.092022,
+"lon": -84.604108,
+"on": "2026-12-28"
 },
 "city|US|somerset|ma": {
 "by": "nominatim",
@@ -9579,6 +9603,10 @@
 "miss": true,
 "on": "2026-12-23"
 },
+"venue|US|cloak and dagger comics and games|ormond beach|fl": {
+"miss": true,
+"on": "2026-12-28"
+},
 "venue|US|clutch gaming|triadelphia|wv": {
 "miss": true,
 "on": "2026-12-16"
@@ -10325,6 +10353,12 @@
 "lon": -104.749872,
 "on": "2026-10-21"
 },
+"venue|US|dungeons gate|ankeny|ia": {
+"by": "nominatim",
+"lat": 41.75209,
+"lon": -93.599868,
+"on": "2026-12-28"
+},
 "venue|US|dvy cards and collectibles|martinez|ca": {
 "miss": true,
 "on": "2026-12-16"
@@ -10616,6 +10650,12 @@
 "lat": 42.247474,
 "lon": -85.590138,
 "on": "2026-12-21"
+},
+"venue|US|fantastic realmz|college|ak": {
+"by": "nominatim",
+"lat": 64.848297,
+"lon": -147.867416,
+"on": "2026-12-28"
 },
 "venue|US|fantasy bay|bayonne|nj": {
 "miss": true,
@@ -13131,6 +13171,10 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|never tell me the odds games and collectibles|san antonio|tx": {
+"miss": true,
+"on": "2026-12-28"
+},
 "venue|US|neverending game store ii|republic|mo": {
 "miss": true,
 "on": "2026-12-18"
@@ -13262,6 +13306,10 @@
 "lat": 34.937395,
 "lon": -82.226251,
 "on": "2026-10-21"
+},
+"venue|US|nrtc|eureka|ca": {
+"miss": true,
+"on": "2026-12-28"
 },
 "venue|US|nxt legaci gaming|new york|ny": {
 "miss": true,
@@ -13741,6 +13789,10 @@
 "miss": true,
 "on": "2026-12-20"
 },
+"venue|US|r and b cards and collectibles llc|erin|tn": {
+"miss": true,
+"on": "2026-12-28"
+},
 "venue|US|r u game|saline|mi": {
 "by": "nominatim",
 "lat": 42.178487,
@@ -14099,6 +14151,10 @@
 "miss": true,
 "on": "2026-12-20"
 },
+"venue|US|shigii|lauderhill|fl": {
+"miss": true,
+"on": "2026-12-28"
+},
 "venue|US|shiny cardboard tcg|baldwinsville|ny": {
 "miss": true,
 "on": "2026-12-21"
@@ -14110,6 +14166,12 @@
 "venue|US|shore gamers|red bank|nj": {
 "miss": true,
 "on": "2026-12-22"
+},
+"venue|US|shuffle and cut games|brea|ca": {
+"by": "nominatim",
+"lat": 33.914118,
+"lon": -117.890342,
+"on": "2026-12-28"
 },
 "venue|US|shuffle n roll|mebane|nc": {
 "miss": true,
@@ -15016,6 +15078,10 @@
 "lat": 34.068115,
 "lon": -117.649487,
 "on": "2026-12-16"
+},
+"venue|US|the local game shop|somerset|ky": {
+"miss": true,
+"on": "2026-12-28"
 },
 "venue|US|the mana base|waco|tx": {
 "miss": true,
