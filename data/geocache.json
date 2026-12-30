@@ -1911,6 +1911,12 @@
 "lon": -76.33271,
 "on": "2026-12-21"
 },
+"city|US|baldwin|ny": {
+"by": "nominatim",
+"lat": 40.650777,
+"lon": -73.612411,
+"on": "2026-12-30"
+},
 "city|US|baltimore|md": {
 "by": "nominatim",
 "lat": 39.290882,
@@ -2695,6 +2701,12 @@
 "lon": -83.000707,
 "on": "2026-12-19"
 },
+"city|US|commerce|ca": {
+"by": "nominatim",
+"lat": 34.003218,
+"lon": -118.154196,
+"on": "2026-12-30"
+},
 "city|US|concord|ca": {
 "by": "nominatim",
 "lat": 37.976852,
@@ -2916,6 +2928,12 @@
 "lat": 26.318342,
 "lon": -80.099631,
 "on": "2026-12-21"
+},
+"city|US|deerfield|wi": {
+"by": "nominatim",
+"lat": 43.053816,
+"lon": -89.074915,
+"on": "2026-12-30"
 },
 "city|US|deland|fl": {
 "by": "nominatim",
@@ -3174,6 +3192,12 @@
 "lat": 41.976772,
 "lon": -72.591711,
 "on": "2026-10-21"
+},
+"city|US|englewood|nj": {
+"by": "nominatim",
+"lat": 40.892933,
+"lon": -73.972651,
+"on": "2026-12-30"
 },
 "city|US|englewood|oh": {
 "by": "nominatim",
@@ -3772,6 +3796,12 @@
 "lat": 40.451154,
 "lon": -85.369972,
 "on": "2026-12-22"
+},
+"city|US|hartford|wi": {
+"by": "nominatim",
+"lat": 43.317744,
+"lon": -88.378851,
+"on": "2026-12-30"
 },
 "city|US|hartselle|al": {
 "by": "nominatim",
@@ -5687,6 +5717,12 @@
 "lon": -85.805386,
 "on": "2026-12-16"
 },
+"city|US|panama city|fl": {
+"by": "nominatim",
+"lat": 30.158652,
+"lon": -85.660294,
+"on": "2026-12-30"
+},
 "city|US|paragould|ar": {
 "by": "nominatim",
 "lat": 36.058402,
@@ -6920,6 +6956,12 @@
 "lat": 30.173419,
 "lon": -95.504686,
 "on": "2026-10-21"
+},
+"city|US|thousand oaks|ca": {
+"by": "nominatim",
+"lat": 34.170561,
+"lon": -118.837594,
+"on": "2026-12-30"
 },
 "city|US|tifton|ga": {
 "by": "nominatim",
@@ -9845,6 +9887,10 @@
 "miss": true,
 "on": "2026-12-19"
 },
+"venue|US|comic emporium llc|panama city|fl": {
+"miss": true,
+"on": "2026-12-30"
+},
 "venue|US|comic fusion|flemington|nj": {
 "miss": true,
 "on": "2026-12-19"
@@ -9952,6 +9998,10 @@
 "venue|US|cosmic collectibles llc|monroe|wi": {
 "miss": true,
 "on": "2026-12-16"
+},
+"venue|US|cosmic comics and games|baldwin|ny": {
+"miss": true,
+"on": "2026-12-30"
 },
 "venue|US|cosmic comics and games|englewood|oh": {
 "miss": true,
@@ -11153,6 +11203,12 @@
 "miss": true,
 "on": "2026-12-19"
 },
+"venue|US|game masters|pittsburgh|pa": {
+"by": "nominatim",
+"lat": 40.517842,
+"lon": -80.030357,
+"on": "2026-12-30"
+},
 "venue|US|game n grub|fowler|in": {
 "miss": true,
 "on": "2026-12-20"
@@ -11178,6 +11234,10 @@
 "venue|US|game o storus|largo|fl": {
 "miss": true,
 "on": "2026-12-16"
+},
+"venue|US|game ogre|thousand oaks|ca": {
+"miss": true,
+"on": "2026-12-30"
 },
 "venue|US|game on 1|augusta|me": {
 "miss": true,
@@ -11912,6 +11972,10 @@
 "venue|US|gxgamers|los angeles|ca": {
 "miss": true,
 "on": "2026-12-16"
+},
+"venue|US|gym heroes tcg|deerfield|wi": {
+"miss": true,
+"on": "2026-12-30"
 },
 "venue|US|hadleys hope collectibles video game and creativity center|craig|co": {
 "miss": true,
@@ -13209,6 +13273,10 @@
 "miss": true,
 "on": "2026-12-19"
 },
+"venue|US|myrmidon games|hartford|wi": {
+"miss": true,
+"on": "2026-12-30"
+},
 "venue|US|mystery mtg|plano|tx": {
 "miss": true,
 "on": "2026-12-18"
@@ -14173,6 +14241,10 @@
 "lon": -75.608358,
 "on": "2026-12-22"
 },
+"venue|US|saga concepts|englewood|nj": {
+"miss": true,
+"on": "2026-12-30"
+},
 "venue|US|sages portal|spokane|wa": {
 "miss": true,
 "on": "2026-12-17"
@@ -14474,6 +14546,10 @@
 "venue|US|spielbound board game cafe|omaha|ne": {
 "miss": true,
 "on": "2026-12-21"
+},
+"venue|US|spikes lounge|commerce|ca": {
+"miss": true,
+"on": "2026-12-30"
 },
 "venue|US|spokane valley sports and trading cards|spokane valley|wa": {
 "miss": true,
@@ -15302,6 +15378,10 @@
 "lat": 42.718353,
 "lon": -87.835464,
 "on": "2026-12-21"
+},
+"venue|US|the secret lair comics|harrisonburg|va": {
+"miss": true,
+"on": "2026-12-30"
 },
 "venue|US|the shire|greenville|il": {
 "by": "nominatim",
