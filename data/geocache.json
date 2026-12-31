@@ -1567,6 +1567,12 @@
 "lon": -79.383935,
 "on": "2026-10-21"
 },
+"city|CA|trois rivieres|qc": {
+"by": "nominatim",
+"lat": 46.343232,
+"lon": -72.542849,
+"on": "2026-12-31"
+},
 "city|CA|vancouver|bc": {
 "by": "nominatim",
 "lat": 49.260872,
@@ -3019,6 +3025,12 @@
 "lon": -98.052238,
 "on": "2026-12-22"
 },
+"city|US|dothan|al": {
+"by": "nominatim",
+"lat": 31.223728,
+"lon": -85.393438,
+"on": "2026-12-31"
+},
 "city|US|dover|de": {
 "by": "nominatim",
 "lat": 39.158168,
@@ -3940,6 +3952,12 @@
 "lat": 42.241767,
 "lon": -70.889768,
 "on": "2026-12-29"
+},
+"city|US|hobart|in": {
+"by": "nominatim",
+"lat": 41.532259,
+"lon": -87.255035,
+"on": "2026-12-31"
 },
 "city|US|holladay|ut": {
 "by": "nominatim",
@@ -5226,6 +5244,12 @@
 "lat": 39.934002,
 "lon": -74.890999,
 "on": "2026-12-22"
+},
+"city|US|mt zion|il": {
+"by": "nominatim",
+"lat": 39.771425,
+"lon": -88.874241,
+"on": "2026-12-31"
 },
 "city|US|muncie|in": {
 "by": "nominatim",
@@ -7413,6 +7437,12 @@
 "lon": -71.664391,
 "on": "2026-12-19"
 },
+"city|US|wichita falls|tx": {
+"by": "nominatim",
+"lat": 33.900457,
+"lon": -98.502078,
+"on": "2026-12-31"
+},
 "city|US|wichita|ks": {
 "by": "nominatim",
 "lat": 37.692236,
@@ -8087,6 +8117,10 @@
 "lon": -71.949075,
 "on": "2026-12-17"
 },
+"venue|CA|imaginaire trois rivieres|trois rivieres|qc": {
+"miss": true,
+"on": "2026-12-31"
+},
 "venue|CA|improbable escapes wonderland|kingston|on": {
 "miss": true,
 "on": "2026-12-16"
@@ -8235,7 +8269,7 @@
 },
 "venue|CA|morrison trading post|airdrie|ab": {
 "miss": true,
-"on": "2026-10-21"
+"on": "2026-12-31"
 },
 "venue|CA|mostly games and collectibles|port coquitlam|bc": {
 "miss": true,
@@ -8676,6 +8710,12 @@
 "venue|US|a g collectibles|rancho cucamonga|ca": {
 "miss": true,
 "on": "2026-12-16"
+},
+"venue|US|a hidden fortress|simi valley|ca": {
+"by": "nominatim",
+"lat": 34.27125,
+"lon": -118.73,
+"on": "2026-12-31"
 },
 "venue|US|a store of fire and dice|lynbrook|ny": {
 "miss": true,
@@ -9793,6 +9833,12 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|coliseum of comics gainesville|gainesville|fl": {
+"by": "nominatim",
+"lat": 29.675694,
+"lon": -82.390489,
+"on": "2026-12-31"
+},
 "venue|US|coliseum of comics lakeland|lakeland|fl": {
 "miss": true,
 "on": "2026-12-23"
@@ -9850,6 +9896,10 @@
 "lat": 38.471956,
 "lon": -77.99485,
 "on": "2026-12-16"
+},
+"venue|US|collectors den|wichita falls|tx": {
+"miss": true,
+"on": "2026-12-31"
 },
 "venue|US|collectors haven|spanish fork|ut": {
 "miss": true,
@@ -10409,6 +10459,10 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|dragons lair comics and fantasy at alamo ranch|san antonio|tx": {
+"miss": true,
+"on": "2026-12-31"
+},
 "venue|US|dragons lair comics and games blondo|omaha|ne": {
 "miss": true,
 "on": "2026-12-19"
@@ -10540,6 +10594,10 @@
 "venue|US|east coast cards and nerds|palm bay|fl": {
 "miss": true,
 "on": "2026-12-21"
+},
+"venue|US|east coast collectibles|clifton park|ny": {
+"miss": true,
+"on": "2026-12-31"
 },
 "venue|US|east coast gamers|toms river|nj": {
 "by": "nominatim",
@@ -14419,6 +14477,10 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|sir collectibles|kissimmee|fl": {
+"miss": true,
+"on": "2026-12-31"
+},
 "venue|US|six feet under games|gap|pa": {
 "miss": true,
 "on": "2026-12-16"
@@ -15113,6 +15175,12 @@
 "lon": -122.472468,
 "on": "2026-12-20"
 },
+"venue|US|the game preserve bloomington|bloomington|in": {
+"by": "nominatim",
+"lat": 39.162808,
+"lon": -86.496009,
+"on": "2026-12-31"
+},
 "venue|US|the game preserve|indianapolis|in": {
 "miss": true,
 "on": "2026-12-22"
@@ -15252,6 +15320,14 @@
 "lat": 28.677963,
 "lon": -81.334857,
 "on": "2026-12-21"
+},
+"venue|US|the hidden lair|mt zion|il": {
+"miss": true,
+"on": "2026-12-31"
+},
+"venue|US|the hobby hub|dothan|al": {
+"miss": true,
+"on": "2026-12-31"
 },
 "venue|US|the hotspot gaming cafe|kapolei|hi": {
 "miss": true,
@@ -15905,6 +15981,10 @@
 "miss": true,
 "on": "2026-12-16"
 },
+"venue|US|underground case breaks|hobart|in": {
+"miss": true,
+"on": "2026-12-31"
+},
 "venue|US|underground games|copperas cove|tx": {
 "miss": true,
 "on": "2026-12-26"
@@ -16000,6 +16080,12 @@
 "lat": 39.31533,
 "lon": -84.221728,
 "on": "2026-12-20"
+},
+"venue|US|victory point cafe|berkeley|ca": {
+"by": "nominatim",
+"lat": 37.875295,
+"lon": -122.268551,
+"on": "2026-12-31"
 },
 "venue|US|victory point games|gastonia|nc": {
 "miss": true,
