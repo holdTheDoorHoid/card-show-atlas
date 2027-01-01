@@ -1699,6 +1699,12 @@
 "lon": -106.650985,
 "on": "2026-12-16"
 },
+"city|US|alexandria|la": {
+"by": "nominatim",
+"lat": 31.311946,
+"lon": -92.445356,
+"on": "2027-01-01"
+},
 "city|US|alpharetta|ga": {
 "by": "nominatim",
 "lat": 34.075596,
@@ -5227,6 +5233,12 @@
 "lon": -84.76685,
 "on": "2026-12-21"
 },
+"city|US|mount pleasant|wi": {
+"by": "nominatim",
+"lat": 42.719161,
+"lon": -87.854336,
+"on": "2027-01-01"
+},
 "city|US|mount sterling|ky": {
 "by": "nominatim",
 "lat": 38.056108,
@@ -6711,6 +6723,12 @@
 "lon": -86.930002,
 "on": "2026-12-18"
 },
+"city|US|spring lake|nc": {
+"by": "nominatim",
+"lat": 35.16794,
+"lon": -78.972806,
+"on": "2027-01-01"
+},
 "city|US|springfield|mo": {
 "by": "nominatim",
 "lat": 37.208173,
@@ -7292,6 +7310,12 @@
 "lat": 39.755783,
 "lon": -77.577651,
 "on": "2026-12-12"
+},
+"city|US|waynesville|mo": {
+"by": "nominatim",
+"lat": 37.814142,
+"lon": -92.226688,
+"on": "2027-01-01"
 },
 "city|US|waynesville|nc": {
 "by": "nominatim",
@@ -8091,6 +8115,10 @@
 "miss": true,
 "on": "2026-12-19"
 },
+"venue|CA|hobbiesville boutique inc|ottawa|on": {
+"miss": true,
+"on": "2027-01-01"
+},
 "venue|CA|hobbiesville|old toronto|on": {
 "miss": true,
 "on": "2026-12-16"
@@ -8110,6 +8138,10 @@
 "venue|CA|hyper games chamber|slave lake|ab": {
 "miss": true,
 "on": "2026-12-16"
+},
+"venue|CA|imaginaire chicoutimi|chicoutimi|qc": {
+"miss": true,
+"on": "2027-01-01"
 },
 "venue|CA|imaginaire sherbrooke|sherbrooke|qc": {
 "by": "nominatim",
@@ -9949,6 +9981,10 @@
 "miss": true,
 "on": "2026-12-20"
 },
+"venue|US|comic hoarderz|waynesville|mo": {
+"miss": true,
+"on": "2027-01-01"
+},
 "venue|US|comic monstore|salisbury|nc": {
 "miss": true,
 "on": "2026-12-19"
@@ -10328,6 +10364,12 @@
 "venue|US|dice guys llc|colorado springs|co": {
 "miss": true,
 "on": "2026-12-22"
+},
+"venue|US|dice house games|orange|ca": {
+"by": "nominatim",
+"lat": 33.836432,
+"lon": -117.843362,
+"on": "2027-01-01"
 },
 "venue|US|digital heroes|walla walla|wa": {
 "miss": true,
@@ -10745,6 +10787,10 @@
 "miss": true,
 "on": "2026-12-20"
 },
+"venue|US|etb games|alexandria|la": {
+"miss": true,
+"on": "2027-01-01"
+},
 "venue|US|etb games|hertford|nc": {
 "miss": true,
 "on": "2026-12-29"
@@ -10930,6 +10976,12 @@
 "lat": 42.015307,
 "lon": -91.633422,
 "on": "2026-10-21"
+},
+"venue|US|five star games west springfield|west springfield|ma": {
+"by": "nominatim",
+"lat": 42.095513,
+"lon": -72.600236,
+"on": "2027-01-01"
 },
 "venue|US|five6 gaming|pickerington|oh": {
 "miss": true,
@@ -11502,6 +11554,10 @@
 "venue|US|gamers guild north phoenix|phoenix|az": {
 "miss": true,
 "on": "2026-10-21"
+},
+"venue|US|gamers guild|spring lake|nc": {
+"miss": true,
+"on": "2027-01-01"
 },
 "venue|US|gamers haven|parma heights|oh": {
 "by": "nominatim",
@@ -13089,6 +13145,10 @@
 "lon": -104.87663,
 "on": "2026-12-21"
 },
+"venue|US|menagerie games and accessories|mount pleasant|wi": {
+"miss": true,
+"on": "2027-01-01"
+},
 "venue|US|merlyns|spokane|wa": {
 "by": "nominatim",
 "lat": 47.658915,
@@ -13889,6 +13949,12 @@
 "miss": true,
 "on": "2026-12-18"
 },
+"venue|US|play and talk|mobile|al": {
+"by": "nominatim",
+"lat": 30.674697,
+"lon": -88.172881,
+"on": "2027-01-01"
+},
 "venue|US|play more games llc|gaithersburg|md": {
 "miss": true,
 "on": "2026-12-18"
@@ -14682,6 +14748,10 @@
 "lat": 38.54377,
 "lon": -106.937751,
 "on": "2026-12-16"
+},
+"venue|US|strategic mind games|conroe|tx": {
+"miss": true,
+"on": "2027-01-01"
 },
 "venue|US|stueckle sky center|boise|id": {
 "miss": true,
